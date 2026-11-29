@@ -1,0 +1,8011 @@
+{
+ "version": 1,
+ "date": "2026-11-29",
+ "articles": [
+  {
+   "source": "hatena",
+   "url": "https://togetter.com/li/2776106",
+   "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
+   "author": null,
+   "score": 370,
+   "tags": [
+    "windows",
+    "OCR",
+    "microsoft",
+    "画像",
+    "ツール",
+    "文字",
+    "PowerToys",
+    "tips",
+    "PC"
+   ],
+   "published_at": "2026-11-28T12:07:43+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
+   "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+   "author": null,
+   "score": 193,
+   "tags": [
+    "技術",
+    "AI",
+    "ドローン",
+    "機械",
+    "開発",
+    "システム",
+    "ウクライナ",
+    "戦争"
+   ],
+   "published_at": "2026-11-28T14:00:11+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+   "title": "パスキーは最強で美しいよ、正しく実装すればね",
+   "author": null,
+   "score": 174,
+   "tags": [
+    "セキュリティ",
+    "認証",
+    "security",
+    "設計"
+   ],
+   "published_at": "2026-11-28T08:31:00+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
+   "title": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ",
+   "author": null,
+   "score": 167,
+   "tags": [
+    "AI",
+    "労働",
+    "データ",
+    "研究"
+   ],
+   "published_at": "2026-11-28T10:03:10+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu",
+   "title": "データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論",
+   "author": null,
+   "score": 150,
+   "tags": [
+    "AI",
+    "Claude Code",
+    "Claude"
+   ],
+   "published_at": "2026-11-28T03:03:30+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+   "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+   "author": null,
+   "score": 102,
+   "tags": [
+    "php",
+    "laravel",
+    "セキュリティ",
+    "AI",
+    "システム",
+    "security"
+   ],
+   "published_at": "2026-11-27T23:24:49+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
+   "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+   "author": null,
+   "score": 84,
+   "tags": [
+    "AI",
+    "アーキテクチャ",
+    "開発"
+   ],
+   "published_at": "2026-11-28T04:48:16+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://www.watch.impress.co.jp/docs/series/kodera/2159299.html",
+   "title": "腰を守ろう。座り仕事にエルゴノミクスチェアが最適解なわけ【小寺信良のくらしDX】",
+   "author": null,
+   "score": 61,
+   "tags": [
+    "product",
+    "健康",
+    "gadget",
+    "資料",
+    "life",
+    "生活"
+   ],
+   "published_at": "2026-11-28T01:36:42+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://speakerdeck.com/nrslib/cqrs-es-practice-guide",
+   "title": "CQRS+ES実践ガイド / CQRS+ES Practice Guide",
+   "author": null,
+   "score": 51,
+   "tags": [
+    "design"
+   ],
+   "published_at": "2026-11-28T09:23:13+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+   "title": "ルールを増やすな、検証を自動化しろ",
+   "author": null,
+   "score": 49,
+   "tags": [
+    "AI",
+    "テスト",
+    "開発",
+    "プログラミング"
+   ],
+   "published_at": "2026-11-28T23:03:37+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://zenn.dev/pdfractal/articles/b554fa07e969cc",
+   "title": "なぜ、Rustは未来永劫普及しないと言えるのか？",
+   "author": null,
+   "score": 49,
+   "tags": [
+    "Rust",
+    "AI",
+    "プログラミング",
+    "開発",
+    "language",
+    "言語",
+    "考察",
+    "development"
+   ],
+   "published_at": "2026-11-28T11:28:30+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/",
+   "title": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev",
+   "author": null,
+   "score": 48,
+   "tags": [
+    "github",
+    "security"
+   ],
+   "published_at": "2026-11-28T12:43:49+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://speakerdeck.com/mirakui/20261127-yapc-lt",
+   "title": "CTOからエンジニアへ",
+   "author": null,
+   "score": 46,
+   "tags": [
+    "エンジニア",
+    "ビジネス"
+   ],
+   "published_at": "2026-11-28T08:36:55+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
+   "title": "リファクタリング再入門 - AI時代の価値考察",
+   "author": null,
+   "score": 41,
+   "tags": [],
+   "published_at": "2026-11-28T05:40:29+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://blog.kushii.net/archives/2026/11/28/194645",
+   "title": "ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録 - 941::blog",
+   "author": null,
+   "score": 32,
+   "tags": [
+    "isucon",
+    "いい話"
+   ],
+   "published_at": "2026-11-28T12:01:23+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+   "author": null,
+   "score": 30,
+   "tags": [
+    "セキュリティ",
+    "AI",
+    "tools",
+    "人工知能",
+    "security"
+   ],
+   "published_at": "2026-11-28T12:44:56+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://gendai.media/articles/-/173207",
+   "title": "iPhoneやアンドロイドは脆弱…！「最強のOS」の名前",
+   "author": null,
+   "score": 30,
+   "tags": [
+    "OS",
+    "セキュリティ",
+    "security",
+    "事例",
+    "スマホ",
+    "情報",
+    "mobile"
+   ],
+   "published_at": "2026-11-28T01:57:38+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/",
+   "title": "組織で結果を出すAI駆動開発 全開発工程を自動化するアーキテクチャ設計の実践知",
+   "author": null,
+   "score": 29,
+   "tags": [],
+   "published_at": "2026-11-27T08:07:20+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+   "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+   "author": null,
+   "score": 26,
+   "tags": [],
+   "published_at": "2026-11-28T08:05:37+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://zenn.dev/pdfractal/articles/b8f699c229d42a",
+   "title": "なぜ、RustがAI時代に覇権言語になる可能性が割と高いのか？",
+   "author": null,
+   "score": 23,
+   "tags": [],
+   "published_at": "2026-03-06T14:10:04+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://note.com/molohostchu/n/n009e357ba1fa",
+   "title": "アングラ・自由・非検閲プライバシー関連や情報収集のリンク・メモ集｜モロホスト厨",
+   "author": null,
+   "score": 19,
+   "tags": [
+    "ネット",
+    "サービス",
+    "情報",
+    "技術",
+    "web"
+   ],
+   "published_at": "2026-11-28T15:06:48+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news020.html",
+   "title": "【Win11新機能】もうインストールメディアは不要？　Windows 11「クラウドリビルド」のメリットと落とし穴",
+   "author": null,
+   "score": 15,
+   "tags": [
+    "設定",
+    "Windows",
+    "PC",
+    "tips"
+   ],
+   "published_at": "2026-11-26T23:18:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d",
+   "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
+   "author": "yuyanz",
+   "score": 14,
+   "tags": [
+    "Microsoft",
+    "M365",
+    "copilot",
+    "なんでもCopilot",
+    "AI"
+   ],
+   "published_at": "2026-11-28T13:06:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
+   "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+   "author": "admin2026",
+   "score": 14,
+   "tags": [
+    "個人開発",
+    "初心者",
+    "ClaudeCode",
+    "生成AI",
+    "AI"
+   ],
+   "published_at": "2026-11-28T05:31:28+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://gigazine.net/news/20261128-fake-911-call-ai/",
+   "title": "AI音声による虚偽通報が深刻化",
+   "author": null,
+   "score": 14,
+   "tags": [],
+   "published_at": "2026-11-27T23:02:45+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://fabscene.com/new/make/phosphor-waveshare-esp32-s3-touch-lcd-3-49-retro-desk-clock-firmware/",
+   "title": "ESP32の横長液晶を4種のレトロ調の置き時計にするソフト「Phosphor」 - FabScene（ファブシーン）",
+   "author": null,
+   "score": 13,
+   "tags": [
+    "iot"
+   ],
+   "published_at": "2026-11-28T09:45:57+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://speakerdeck.com/nasa9084/yapc-tokyo-2026",
+   "title": "あけおめLINE 傾向とその対策",
+   "author": null,
+   "score": 10,
+   "tags": [
+    "謎"
+   ],
+   "published_at": "2026-11-28T03:01:07+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://anond.hatelabo.jp/20261129001818",
+   "title": "「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた",
+   "author": null,
+   "score": 8,
+   "tags": [
+    "研究"
+   ],
+   "published_at": "2026-11-28T16:31:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1",
+   "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
+   "author": "makinono",
+   "score": 8,
+   "tags": [
+    "copilot",
+    "Microsoft"
+   ],
+   "published_at": "2026-11-27T23:06:16+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
+   "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
+   "author": null,
+   "score": 7,
+   "tags": [],
+   "published_at": "2026-11-28T00:22:45+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "title": "Farewell · Issue #601 · p-e-w/heretic",
+   "author": null,
+   "score": 6,
+   "tags": [],
+   "published_at": "2026-11-28T12:02:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08",
+   "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
+   "author": "moritalous",
+   "score": 5,
+   "tags": [
+    "Claude",
+    "GitHubActions",
+    "AWS",
+    "bedrock"
+   ],
+   "published_at": "2026-11-28T14:54:56+00:00"
+  },
+  {
+   "source": "hatena",
+   "url": "https://github.com/melihkoray/phosphor",
+   "title": "GitHub - melihkoray/phosphor: Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer, pixel scenes. Browser installer.",
+   "author": null,
+   "score": 5,
+   "tags": [],
+   "published_at": "2026-11-28T09:48:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a",
+   "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
+   "author": "nezumickey",
+   "score": 5,
+   "tags": [
+    "自作言語",
+    "構文解析",
+    "AI",
+    "C++"
+   ],
+   "published_at": "2026-11-28T05:22:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98",
+   "title": "初めての re:Invent に行ってきます！",
+   "author": "s_moriyama",
+   "score": 4,
+   "tags": [
+    "AWS",
+    "reinvent2026"
+   ],
+   "published_at": "2026-11-28T07:50:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47",
+   "title": "【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた",
+   "author": "yakumo_09",
+   "score": 3,
+   "tags": [
+    "AWS",
+    "Neptune",
+    "グラフデータベース",
+    "AIDLC",
+    "AIエージェント"
+   ],
+   "published_at": "2026-11-28T08:29:53+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a",
+   "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
+   "author": "rana_kualu",
+   "score": 3,
+   "tags": [
+    "AI",
+    "ポエム",
+    "非線形メタ認知アルゴリズム",
+    "統合コグニティブマトリクス",
+    "超高次量子バイアス還元初期フェーズ"
+   ],
+   "published_at": "2026-11-28T06:47:35+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/news_it_enj/items/ac541d96c8bb999eda7d",
+   "title": "ElastiCache Serverless for ValkeyのDynamoDB cachingをLambda+cdkdで試してみた",
+   "author": "news_it_enj",
+   "score": 3,
+   "tags": [
+    "AWS",
+    "ElastiCache",
+    "Valkey",
+    "CDK",
+    "cdkd"
+   ],
+   "published_at": "2026-11-28T04:40:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mshdtksk/items/ebb3aeb8cfd39b4caa9c",
+   "title": "DataScience&DataEngineering MeetUp #3 レポート",
+   "author": "mshdtksk",
+   "score": 3,
+   "tags": [
+    "Snowflake",
+    "データサイエンス",
+    "データエンジニアリング"
+   ],
+   "published_at": "2026-11-28T03:58:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/polymetisoutis/items/5fc821a2c7822b165975",
+   "title": "React JSXでのmapの作法(アロー関数)",
+   "author": "polymetisoutis",
+   "score": 2,
+   "tags": [
+    "React",
+    "JavaScript"
+   ],
+   "published_at": "2026-11-28T14:30:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shin3tky/items/d542a5a340ddd8ee06fa",
+   "title": "「送り仮名を無視する言語」のために Language Server を作った話 ― 日本語プログラミング言語 Mind の VS Code 拡張",
+   "author": "shin3tky",
+   "score": 2,
+   "tags": [
+    "mind",
+    "VSCode",
+    "LSP",
+    "TypeScript",
+    "日本語プログラミング言語"
+   ],
+   "published_at": "2026-11-28T13:33:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da",
+   "title": "AIエージェントは古い AGENTS.md を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に",
+   "author": "mizuki_wakabayashi",
+   "score": 2,
+   "tags": [
+    "tips",
+    "ClaudeCode",
+    "codex",
+    "AIエージェント",
+    "AGENTS.md"
+   ],
+   "published_at": "2026-11-28T12:29:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Huurin21/items/907089d8d3ab50beae4c",
+   "title": "本物のコードが動くプログラミング学習ゲームを Unity で作った話",
+   "author": "Huurin21",
+   "score": 2,
+   "tags": [
+    "Unity",
+    "C#",
+    "個人開発",
+    "Roslyn",
+    "プログラミング学習"
+   ],
+   "published_at": "2026-11-28T09:55:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yakumo_09/items/ad5b2afaf3673578e4e7",
+   "title": "【AWS】AgentCore Gateway と Step Functions の連携における2つの構成の比較 – エージェントが親か、ワークフローが親か",
+   "author": "yakumo_09",
+   "score": 2,
+   "tags": [
+    "AWS",
+    "AgentCore",
+    "stepfunctions",
+    "AIエージェント",
+    "bedrock"
+   ],
+   "published_at": "2026-11-28T06:45:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/engchina/items/ab313cba6f3a979c67f0",
+   "title": "【Oracle AI Data Platform】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
+   "author": "engchina",
+   "score": 2,
+   "tags": [
+    "oci",
+    "aidp",
+    "Workflow",
+    "Spark",
+    "データパイプライン"
+   ],
+   "published_at": "2026-11-28T06:36:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/engchina/items/39444155670c87c66ef2",
+   "title": "【Oracle AI Data Platform】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
+   "author": "engchina",
+   "score": 2,
+   "tags": [
+    "oci",
+    "Spark",
+    "Pyspark",
+    "aidp",
+    "autonomous_database"
+   ],
+   "published_at": "2026-11-28T05:57:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/engchina/items/ce25eb5c3510e6ce0031",
+   "title": "【Oracle AI Data Platform】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
+   "author": "engchina",
+   "score": 2,
+   "tags": [
+    "oci",
+    "OracleDatabase",
+    "autonomous_database",
+    "aidp",
+    "データカタログ"
+   ],
+   "published_at": "2026-11-28T04:47:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/palafonda67/items/e3cea9a483a4335f9e6c",
+   "title": "Claude Code の Skill で「根拠のない指摘」を出さない SEO 監査を作る（SKILL.md と検証スクリプト全文）",
+   "author": "palafonda67",
+   "score": 2,
+   "tags": [
+    "ClaudeCode",
+    "Claude",
+    "SEO",
+    "Python",
+    "生成AI"
+   ],
+   "published_at": "2026-11-27T23:46:32+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/NovaSolver/items/0f53f3814ca8e3ae61db",
+   "title": "Re=200では、Stokesの式の球抗力はCFDの約1/6.5：AIに解析させて分かった、教科書の式が外れる10の場面",
+   "author": "NovaSolver",
+   "score": 2,
+   "tags": [
+    "ClaudeCode",
+    "MCP",
+    "Python",
+    "AI",
+    "材料力学"
+   ],
+   "published_at": "2026-11-27T23:00:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Git_Dayori/items/fbd342d5ad92c7552e29",
+   "title": "【GitHub日報】初登場ゼロが8日連続、spec-kitが再ランクイン — 2026-11-28",
+   "author": "Git_Dayori",
+   "score": 2,
+   "tags": [
+    "GitHub",
+    "トレンド",
+    "OSS",
+    "AI",
+    "開発ツール"
+   ],
+   "published_at": "2026-11-27T22:32:35+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41",
+   "title": "Codex CLI に貼った API キーは ~/.codex/sessions と SQLite に平文で残る：codex delete 後も DB ファイルに文字列が残り、--ephemeral なら残らなかった（Codex CLI 0.172.0で確認）",
+   "author": "supportapp3",
+   "score": 2,
+   "tags": [
+    "codex",
+    "OpenAI",
+    "Security",
+    "apiキー",
+    "AIエージェント"
+   ],
+   "published_at": "2026-11-27T20:16:53+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/orangist/items/4187905b1da1265c00c0",
+   "title": "【新資格】Google Cloud Professional Agentic Architectとは？全冠保持者が試験範囲と対策を調べてみた",
+   "author": "orangist",
+   "score": 1,
+   "tags": [
+    "GoogleCloud",
+    "資格",
+    "AIエージェント",
+    "Gemini",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T14:54:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tanghao/items/8a9c761b8a636cae31d3",
+   "title": "「Claude Code があれば十分では？」と聞かれて、AI 開発の「段」を調べて並べてみた",
+   "author": "tanghao",
+   "score": 1,
+   "tags": [
+    "AIエージェント",
+    "Claude",
+    "生成AI",
+    "開発プロセス",
+    "OAL"
+   ],
+   "published_at": "2026-11-28T14:44:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ryu0947/items/c854069f7b75e1bac218",
+   "title": "【Git】ファイルの改行コードが自動変換されて困った話",
+   "author": "ryu0947",
+   "score": 1,
+   "tags": [
+    "Git",
+    "改行コード",
+    "Windows"
+   ],
+   "published_at": "2026-11-28T14:38:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/orangist/items/3cdf5594e5bc363ac7bf",
+   "title": "その使い方大丈夫？Amazon BedrockでClaude Codeをセキュアに利用するための環境を構築してみた",
+   "author": "orangist",
+   "score": 1,
+   "tags": [
+    "AWS",
+    "bedrock",
+    "ClaudeCode",
+    "Security",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T14:27:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/astsec/items/0904dc5060bd8713dc73",
+   "title": "DISKO 1 解答メモ",
+   "author": "astsec",
+   "score": 1,
+   "tags": [
+    "Forensics",
+    "picoCTF",
+    "CTF"
+   ],
+   "published_at": "2026-11-28T14:08:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/gataca27/items/4eb7aff7ee2bf11bce1d",
+   "title": "AIに仕様を伝えるならUSDM：要求・理由から仕様を導出する",
+   "author": "gataca27",
+   "score": 1,
+   "tags": [
+    "生成AI",
+    "USDM",
+    "XDDP",
+    "要求仕様",
+    "ClaudeCode"
+   ],
+   "published_at": "2026-11-28T14:07:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hyouri/items/b42213e5c48f817cbccd",
+   "title": "ABC486のPython解答（A～E）",
+   "author": "hyouri",
+   "score": 1,
+   "tags": [
+    "ABC486",
+    "Python",
+    "AtCoder",
+    "競技プログラミング"
+   ],
+   "published_at": "2026-11-28T14:06:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/TechU_Engineering/items/8847b175d86d795baedf",
+   "title": "AIコーディングにコード解析ツールは本当に必要か？ — 約20万行のOSSでGraphify・Serenaを実践検証",
+   "author": "TechU_Engineering",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "AI駆動開発",
+    "MCP",
+    "Serena",
+    "graphify"
+   ],
+   "published_at": "2026-11-28T14:05:55+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/atwits/items/92eeb447ac616637541b",
+   "title": "OCI Generative AI Agentsで構築したRAGを外部から呼び出してみた",
+   "author": "atwits",
+   "score": 1,
+   "tags": [
+    "oci",
+    "oracle",
+    "rag",
+    "GenerativeAI",
+    "AIエージェント"
+   ],
+   "published_at": "2026-11-28T14:02:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ryo_21/items/f37d4f28c4b167c13dde",
+   "title": "提案書も、工場のデジタルツインも、漫画も。1人で「知的生産スタジオ」を開発できた3つの秘密",
+   "author": "ryo_21",
+   "score": 1,
+   "tags": [
+    "#生成AI",
+    "個人開発",
+    "AIエージェント",
+    "OSS",
+    "AI駆動開発"
+   ],
+   "published_at": "2026-11-28T13:50:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Waipe/items/79ad285d66ce9e5cc9be",
+   "title": "【第075回】Googleマップのiframeまで翻訳されて崩壊！？DOM翻訳フィルターの除外リスト完全防壁",
+   "author": "Waipe",
+   "score": 1,
+   "tags": [
+    "掲示板",
+    "スレッドフロート",
+    "AI",
+    "バイブコーディング",
+    "チャットボット"
+   ],
+   "published_at": "2026-11-28T13:48:24+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ai_secretary/items/6e83e0df8ade656f6b43",
+   "title": "出品パックを作っておいたから、本を出せた ― コピペ用の準備が16日後に役に立った話",
+   "author": "ai_secretary",
+   "score": 1,
+   "tags": [
+    "AI",
+    "自動化",
+    "個人開発",
+    "AIエージェント",
+    "ChatGPT"
+   ],
+   "published_at": "2026-11-28T13:27:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hextomino/items/e02ebf70ef9154adb01c",
+   "title": "Arduino Unoと8×8 LEDで、ぷよぷよを自動プレイする卓上ディスプレイ",
+   "author": "hextomino",
+   "score": 1,
+   "tags": [
+    "Arduino",
+    "NeoPixel",
+    "ぷよぷよ",
+    "アルゴリズム",
+    "ゲームAI"
+   ],
+   "published_at": "2026-11-28T12:42:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nelore/items/4b000a2c6015da9a34f5",
+   "title": "DynamoDBの条件付き書き込みで作る、期限付きロックと分散レートゲート（TypeScript / AWS SDK v3）",
+   "author": "nelore",
+   "score": 1,
+   "tags": [
+    "AWS",
+    "DynamoDB",
+    "TypeScript",
+    "lambda",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T11:45:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hamaguchi0318/items/3fb29673b7466da9ada8",
+   "title": "Power BI のマトリックスで、店舗ごと・月ごとの表を作る方法(CSV の「1月」が日付として読まれ、「January」になったときは、「変更された型」のステップを直す)",
+   "author": "hamaguchi0318",
+   "score": 1,
+   "tags": [
+    "PowerBI",
+    "マトリックス",
+    "PowerQuery",
+    "データ整形"
+   ],
+   "published_at": "2026-11-28T11:38:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Maku-Inc/items/b01d36568abf6f134436",
+   "title": "肥大化CSSに終止符を。Tailwind + コンポーネントで手に入れる究極のメンテナンス術",
+   "author": "Maku-Inc",
+   "score": 1,
+   "tags": [
+    "tailwindcss",
+    "CSS",
+    "コンポーネント",
+    "設計",
+    "フロントエンド"
+   ],
+   "published_at": "2026-11-28T11:00:47+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/zhao-xy/items/fd80d1c318e39d7981fd",
+   "title": "Pythonのトリプルクォート（Triple Quotes）とは？｜複数行の文字列を扱う方法",
+   "author": "zhao-xy",
+   "score": 1,
+   "tags": [
+    "Python",
+    "Python3",
+    "初心者",
+    "文字列",
+    "プログラミング"
+   ],
+   "published_at": "2026-11-28T10:23:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/engchina/items/49c88eded285e84bba61",
+   "title": "【Oracle AI Data Platform】の Agent で、受注データに日本語で質問する（SQL ツール・Visual builder）",
+   "author": "engchina",
+   "score": 1,
+   "tags": [
+    "oci",
+    "oracle",
+    "AIDataPlatform",
+    "AIエージェント",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T09:52:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/parsetree/items/8d0e996e67f06f211e9e",
+   "title": "Claudeの「Install as app」で成果物をMacアプリにする条件と許可の早見表、つまずき4つ",
+   "author": "parsetree",
+   "score": 1,
+   "tags": [
+    "Claude",
+    "ClaudeCode",
+    "Anthropic",
+    "生成AI",
+    "InstallAsApp"
+   ],
+   "published_at": "2026-11-28T09:50:14+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/devEric_ai/items/3f0b7add10f2f6c582bc",
+   "title": "スマホから Claude Code を使う方法：Remote Control・クラウド・SSH + tmux・GUI クライアントを手順つきで比べる（2026年11月版）",
+   "author": "devEric_ai",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "Claude",
+    "tmux",
+    "tailscale",
+    "AIエージェント"
+   ],
+   "published_at": "2026-11-28T09:10:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/pitaspot/items/9a1b06675665bc4e05bc",
+   "title": "失敗はハーネスで防ぐ",
+   "author": "pitaspot",
+   "score": 1,
+   "tags": [
+    "AI活用",
+    "AIエージェント",
+    "ClaudeCode"
+   ],
+   "published_at": "2026-11-28T09:04:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sin-aiagent/items/46baea343f13a7d6a8e8",
+   "title": "Claude Opus 4.5→5.5移行：400になる指定を送信前に点検するPython関数",
+   "author": "sin-aiagent",
+   "score": 1,
+   "tags": [
+    "Claude",
+    "Anthropic",
+    "Python",
+    "ClaudeAPI",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T08:42:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/RYOITABASHI/items/f0cbb40a1e20d9dfeda5",
+   "title": "第30話 Case Fileテーマの配色と反映経路",
+   "author": "RYOITABASHI",
+   "score": 1,
+   "tags": [
+    "Android",
+    "AI",
+    "Shelly",
+    "開発記"
+   ],
+   "published_at": "2026-11-28T08:12:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ifiwereabird/items/9644d87b57d53b41af7a",
+   "title": "wordの漢文に返り点を行間等を崩さずにつけるアプリが若干完成",
+   "author": "ifiwereabird",
+   "score": 1,
+   "tags": [
+    "docx",
+    "JavaScript",
+    "漢文",
+    "Word",
+    "ClaudeCode"
+   ],
+   "published_at": "2026-11-28T08:05:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mylifewithviolin/items/a7069f1f0ede72bff77b",
+   "title": "Java仮想マシン (JVM) 上で走行する日本語プログラミング言語Mind８中間コード（定番アルゴリズム３つ完走）",
+   "author": "mylifewithviolin",
+   "score": 1,
+   "tags": [
+    "C",
+    "Java",
+    "mind",
+    "日本語プログラミング言語",
+    "コンパイラ"
+   ],
+   "published_at": "2026-11-28T07:13:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/gensan64311466/items/09145461eedfe19c1f1f",
+   "title": "図書館の貸出業務に学ぶユビキタス言語",
+   "author": "gensan64311466",
+   "score": 1,
+   "tags": [
+    "DDD",
+    "ユビキタス言語",
+    "DDD入門"
+   ],
+   "published_at": "2026-11-28T07:09:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4",
+   "title": "Claude Code プラグイン入門、3スコープの書き込み先と安全確認を実機で検証した",
+   "author": "kai_kou",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "MCP",
+    "AIAgent",
+    "CLI"
+   ],
+   "published_at": "2026-11-28T07:09:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tgbaggio/items/22cad461ce947bacdce9",
+   "title": "ファイルが残っただけで「サンドボックスが防いだ」と判定しない",
+   "author": "tgbaggio",
+   "score": 1,
+   "tags": [
+    "AIエージェント",
+    "Security",
+    "Windows",
+    "ClaudeCode"
+   ],
+   "published_at": "2026-11-28T07:05:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/code_penguin/items/4a718eae7961eaa0df83",
+   "title": "ハーネスエンジニアリングとは？ AIエージェントの能力を引き出す仕組み",
+   "author": "code_penguin",
+   "score": 1,
+   "tags": [
+    "生成AI",
+    "AIエージェント",
+    "ハーネスエンジニアリング",
+    "codex",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T06:35:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ishou/items/8506afa1f64af1ad6d7b",
+   "title": "Claude Code vs Copilot Studio：同じClaudeモデルでも実行環境のスペックは異なるのか？",
+   "author": "ishou",
+   "score": 1,
+   "tags": [
+    "CopilotStudio",
+    "ClaudeCode",
+    "AIエージェント",
+    "生成AI",
+    "Microsoft"
+   ],
+   "published_at": "2026-11-28T06:25:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/gataca27/items/aab5bcd6a413c9e3fd89",
+   "title": "AIエージェントのスキルはどう分ける？工程ごとの汎用スキルと、作業ごとの定型スキル",
+   "author": "gataca27",
+   "score": 1,
+   "tags": [
+    "生成AI",
+    "AIエージェント",
+    "ClaudeCode",
+    "GitHubCopilot",
+    "AgentSkills"
+   ],
+   "published_at": "2026-11-28T06:18:47+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mylifewithviolin/items/a2c0d2dcb570a65dac21",
+   "title": "最初に「あい」を学ぶことば日本語でプログラミング入門（ドリトルで定番アルゴリズム：ユークリッドの互除法）",
+   "author": "mylifewithviolin",
+   "score": 1,
+   "tags": [
+    "日本語プログラミング言語",
+    "日本語プログラミング",
+    "初心者",
+    "新人プログラマ応援",
+    "ドリトル"
+   ],
+   "published_at": "2026-11-28T06:11:15+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Xudev/items/60fba4142d3750326106",
+   "title": "Vercel によるサービスホスティング",
+   "author": "Xudev",
+   "score": 1,
+   "tags": [
+    "Vercel",
+    "GitHub",
+    "プロジェクト管理",
+    "デプロイ",
+    "ホスティング"
+   ],
+   "published_at": "2026-11-28T06:03:50+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nakashizu/items/e9b09cb94a6329e90f98",
+   "title": "セキュリティーキー YubiKey 利用まとめ（2026年11月）",
+   "author": "nakashizu",
+   "score": 1,
+   "tags": [
+    "セキュリティ対策",
+    "パスキー",
+    "セキュリティキー",
+    "yubikey"
+   ],
+   "published_at": "2026-11-28T05:50:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ai_jarvis/items/e70e25772f1dcf503f5c",
+   "title": "フックの終了コード1と2でClaudeはファイルを直すか、60回試した",
+   "author": "ai_jarvis",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "Python",
+    "hooks",
+    "自動化",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T05:07:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/c2d1b51b57a3e3682df9",
+   "title": "アリババのフルスタックAI戦略が、業界横断的な採用拡大を背景にクラウド成長加速と収益性向上を牽引",
+   "author": "alibabacloud-sa",
+   "score": 1,
+   "tags": [
+    "チュートリアル",
+    "AI",
+    "クラウドコンピューティング",
+    "コンピューティング",
+    "Eコマース"
+   ],
+   "published_at": "2026-11-28T04:44:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/techdbblog/items/589c9f0c79dfc14ceb8f",
+   "title": "PostgreSQLでWALが消えない原因をrestart_lsnから特定する",
+   "author": "techdbblog",
+   "score": 1,
+   "tags": [
+    "PostgreSQL",
+    "wal",
+    "replication",
+    "RDS",
+    "DBA"
+   ],
+   "published_at": "2026-11-28T04:03:15+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/satoshimizuhara/items/61e974ff4cb771243990",
+   "title": "引継ぎメモをAIに整理させるとき、先に決めておくのは「読む人の日付」",
+   "author": "satoshimizuhara",
+   "score": 1,
+   "tags": [
+    "AI",
+    "業務改善",
+    "AI活用",
+    "ノウハウ",
+    "仕事術"
+   ],
+   "published_at": "2026-11-28T03:40:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/daisosha/items/5acc40d455fb0f6efb09",
+   "title": "生成AIの回答を実務で使う前に確認したい5つのこと",
+   "author": "daisosha",
+   "score": 1,
+   "tags": [
+    "生成AI",
+    "AI",
+    "レビュー",
+    "プロンプト",
+    "業務改善"
+   ],
+   "published_at": "2026-11-28T03:39:50+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/meruru-tech/items/07f285e9749e1846eaf6",
+   "title": "Qiita CLIで記事を投稿する手順(Qiita初心者)",
+   "author": "meruru-tech",
+   "score": 1,
+   "tags": [
+    "初心者"
+   ],
+   "published_at": "2026-11-28T03:02:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/takamatt_ai/items/e1892c972597e4940433",
+   "title": "Claude Code のフック・エージェント・定期実行の数を、手書きの一覧でなく実物から数える Python にした",
+   "author": "takamatt_ai",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "Python",
+    "hooks",
+    "launchd",
+    "自動化"
+   ],
+   "published_at": "2026-11-28T02:35:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/oficialTEST-TEST/items/b27abed386703990ed2f",
+   "title": "【第4回】現役中学生がブラウザ完結のテスト校正ツールに「図表や写真の自動抽出」を実装した話",
+   "author": "oficialTEST-TEST",
+   "score": 1,
+   "tags": [
+    "JavaScript",
+    "OCR",
+    "個人開発",
+    "中学生",
+    "GithubPages"
+   ],
+   "published_at": "2026-11-28T01:45:41+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/NaokiIshimura/items/9d75f973a26bdb4f1965",
+   "title": "Claude Code 開発者が注目している5つのアップデート（v2.1.331 - v2.1.332）",
+   "author": "NaokiIshimura",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "Claude",
+    "Anthropic",
+    "AI",
+    "アップデート"
+   ],
+   "published_at": "2026-11-28T01:10:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/NaokiIshimura/items/a913479f6fbb2d8447b7",
+   "title": "Claude Code v2.1.331 - v2.1.332 リリースノートまとめ",
+   "author": "NaokiIshimura",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "Claude",
+    "Anthropic",
+    "AI",
+    "リリースノート"
+   ],
+   "published_at": "2026-11-28T01:09:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Hideki_Tamae/items/9af542496e122ebd7f1e",
+   "title": "1。「次の3リクエストでgit statusを見る」と拒否メッセージが約束した直後、そのgit status自体が拒否された回数はこの数字だった",
+   "author": "Hideki_Tamae",
+   "score": 1,
+   "tags": [
+    "AI",
+    "AIエージェント",
+    "ClaudeCode",
+    "Git",
+    "automation"
+   ],
+   "published_at": "2026-11-28T00:46:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kai_kou/items/ae7c6364aae706eed385",
+   "title": "OpenAI Agents SDKのSandbox、execはcmdプロパティで動いた",
+   "author": "kai_kou",
+   "score": 1,
+   "tags": [
+    "OpenSource",
+    "AIAgent",
+    "LLM",
+    "TypeScript"
+   ],
+   "published_at": "2026-11-28T00:09:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sen-ltd/items/4bedf9258911976f0df4",
+   "title": "自己数（セルフナンバー）を探すパズルをソルバー付きでブラウザに — 10¹² までの全数ふるいで OEIS の個数・自己素数・間隔の表と全一致、「生成元が 2 つある数」の個数は OEIS に未収録",
+   "author": "sen-ltd",
+   "score": 1,
+   "tags": [
+    "TypeScript",
+    "アルゴリズム",
+    "数学",
+    "パズル",
+    "個人開発"
+   ],
+   "published_at": "2026-11-27T23:47:29+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ennagara128/items/92377b1fb5377fb7f933",
+   "title": "2026年11月28日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
+   "author": "ennagara128",
+   "score": 1,
+   "tags": [
+    "AI",
+    "生成AI",
+    "AIエージェント",
+    "ClaudeCode",
+    "ChatGPT"
+   ],
+   "published_at": "2026-11-27T23:27:12+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/IT-love-pug/items/dbf4b8353228c68b477f",
+   "title": "boto3入門：PythonからAWS（S3）を操作する — clientとresourceの違いと、つまずきやすい認証・エラー対処",
+   "author": "IT-love-pug",
+   "score": 1,
+   "tags": [
+    "boto3",
+    "Python",
+    "AWS",
+    "S3",
+    "初心者"
+   ],
+   "published_at": "2026-11-27T23:18:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/aletheia-jp/items/d01341c3749a692af267",
+   "title": "AIエージェントの作業をセッションが切れても続けられる「状態ファイル」設計：必須5フィールドと更新ルール",
+   "author": "aletheia-jp",
+   "score": 1,
+   "tags": [
+    "AIエージェント",
+    "LLM",
+    "Muse",
+    "コンテキスト",
+    "運用"
+   ],
+   "published_at": "2026-11-27T21:10:36+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/saitoko/items/6303bca4d49644f844c8",
+   "title": "Claude Code デスクトップの SSH 接続で自宅 Mac mini を外から使う——環境を同期しない2台運用",
+   "author": "saitoko",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "生成AI",
+    "AIエージェント",
+    "SSH",
+    "tailscale"
+   ],
+   "published_at": "2026-11-27T21:00:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tadanok/items/77fa2c7a9d0acd0e3cde",
+   "title": "【特別編】AI と長編小説を 1 本書き上げるまで ─ Claude Code・Codex・claude.ai とスキルで品質を支えた話",
+   "author": "tadanok",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "Claude",
+    "codex",
+    "生成AI",
+    "小説"
+   ],
+   "published_at": "2026-11-27T21:00:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/arairuca/items/3d58a7af5c664dd13a6e",
+   "title": "方形波のフーリエ級数を微分するとデルタ関数が現れるのか",
+   "author": "arairuca",
+   "score": 1,
+   "tags": [
+    "codex",
+    "数学",
+    "Python",
+    "解析学",
+    "物理"
+   ],
+   "published_at": "2026-11-27T18:08:34+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/akihidem/items/4843f7374f096e9c7e07",
+   "title": "Scheduled tasks（旧名 routines）の入口と基本仕様",
+   "author": "akihidem",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "AI開発",
+    "実践"
+   ],
+   "published_at": "2026-11-27T17:56:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/akihidem/items/f613d4616b9ecb1ae73a",
+   "title": "Claude Code フックの三層設定を設計する: イベント・マッチャー・ハンドラーの仕様と「失敗すると素通し」になる落とし穴（2026-11-27 検証）",
+   "author": "akihidem",
+   "score": 1,
+   "tags": [
+    "ClaudeCode",
+    "AI開発",
+    "実践"
+   ],
+   "published_at": "2026-11-27T17:55:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Shiro_Shihi/items/9ca4c9e05b96b86d9dcf",
+   "title": "AIが実装とテストを同じように間違えたら？ 「false」という文字列でレビューする",
+   "author": "Shiro_Shihi",
+   "score": 1,
+   "tags": [
+    "AI",
+    "コードレビュー",
+    "CodeRabbit",
+    "JavaScript"
+   ],
+   "published_at": "2026-11-27T15:56:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/arairuca/items/4b982ddfeef6e823ae85",
+   "title": "2物体クーロン反発における力の時間変化とガウス近似",
+   "author": "arairuca",
+   "score": 1,
+   "tags": [
+    "codex",
+    "Python",
+    "物理",
+    "数学",
+    "数値計算"
+   ],
+   "published_at": "2026-11-27T15:52:14+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/HAL236636/items/6fe46ce4ac5df0ef6bcf",
+   "title": "裏から読むと別のURLになるQRコードを作った（表裏QRメーカー）",
+   "author": "HAL236636",
+   "score": 1,
+   "tags": [
+    "QRコード",
+    "誤り訂正",
+    "リードソロモン符号",
+    "JavaScript",
+    "ネタ"
+   ],
+   "published_at": "2026-11-27T15:31:46+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chris_web3/items/705a65d55dd913758011",
+   "title": "Which Bitcoin address type to use when unwrapping BTC",
+   "author": "chris_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T14:58:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tajio/items/c614f070042deca120fb",
+   "title": "clippy::large_enum_variant は Box で直すべき？ トレードオフを整理する",
+   "author": "tajio",
+   "score": 0,
+   "tags": [
+    "Rust",
+    "clippy",
+    "JISSEN"
+   ],
+   "published_at": "2026-11-28T14:57:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/szaxstom/items/1860b304242b5e0ecbcb",
+   "title": "UTCの日付をそのまま倉庫の作業日として切り出さない",
+   "author": "szaxstom",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "intl",
+    "タイムゾーン"
+   ],
+   "published_at": "2026-11-28T14:56:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shotayagami/items/f90341afe7bac5c7c8d8",
+   "title": "津波警報の「ピロピロ」は何を言っているのか ― EWS 信号を Python で組み立てる",
+   "author": "shotayagami",
+   "score": 0,
+   "tags": [
+    "Python",
+    "音声処理",
+    "防災",
+    "信号処理"
+   ],
+   "published_at": "2026-11-28T14:55:45+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/YokeSin/items/1df73bf80477bf55d882",
+   "title": "IBM Bobの動作を自動化・制御　Lifecycle hooks入門",
+   "author": "YokeSin",
+   "score": 0,
+   "tags": [
+    "IBMBob",
+    "Bob",
+    "hooks",
+    "初心者"
+   ],
+   "published_at": "2026-11-28T14:53:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kanazawa_teppei/items/89d743f6e7b199156e07",
+   "title": "自動で回すAI・バッチが作業中のPCを重くしないために、同時1本・使用中は見送り・メモリ逼迫で待つ(Python標準ライブラリ)",
+   "author": "kanazawa_teppei",
+   "score": 0,
+   "tags": [
+    "Python",
+    "AI",
+    "macOS",
+    "cron",
+    "launchd"
+   ],
+   "published_at": "2026-11-28T14:51:41+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tatsumicro/items/7f74c880d6c982c573a3",
+   "title": "AWS Certified Generative AI Developer - Professional 最後のツメ（運用・評価・API 編）",
+   "author": "tatsumicro",
+   "score": 0,
+   "tags": [
+    "AWS認定試験",
+    "勉強メモ"
+   ],
+   "published_at": "2026-11-28T14:46:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/engchina/items/196ee138b3a2e27616e4",
+   "title": "【Oracle AI Data Platform】の Knowledge Base と RAG ツールで、社内規程にも答える Agent にする（DOCX の取り込み失敗の切り分けつき）",
+   "author": "engchina",
+   "score": 0,
+   "tags": [
+    "oci",
+    "oracle",
+    "AIDataPlatform",
+    "rag",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T14:45:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tatsumicro/items/bf6f21f0c8a9dd4a3769",
+   "title": "AWS Certified Generative AI Developer - Professional 最後のツメ（保護・セキュリティ・ガバナンス編）",
+   "author": "tatsumicro",
+   "score": 0,
+   "tags": [
+    "AWS認定試験",
+    "勉強メモ"
+   ],
+   "published_at": "2026-11-28T14:45:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/diamond15858/items/a87d947db5223e7bebdf",
+   "title": "SESの単価はどう決まるのか ― フリーランス6年と、採用する側2年で見えたこと",
+   "author": "diamond15858",
+   "score": 0,
+   "tags": [
+    "ses",
+    "フリーランス",
+    "キャリア",
+    "ポエム"
+   ],
+   "published_at": "2026-11-28T14:44:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Rio_se/items/f14a69b23b72bd7b74a1",
+   "title": "Markdownの記法を見ながら書くのがしんどいので、整形された見た目のまま編集できるエディタを作った",
+   "author": "Rio_se",
+   "score": 0,
+   "tags": [
+    "Markdown",
+    "Tauri",
+    "個人開発",
+    "Windows",
+    "エディタ"
+   ],
+   "published_at": "2026-11-28T14:44:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tatsumicro/items/c1b3e5f5f3f3105b4f10",
+   "title": "AWS Certified Generative AI Developer - Professional の最後のツメ（エージェント・オーケストレーション編）",
+   "author": "tatsumicro",
+   "score": 0,
+   "tags": [
+    "AWS認定試験",
+    "勉強メモ"
+   ],
+   "published_at": "2026-11-28T14:44:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hashito/items/07cbfa0a24963b35507b",
+   "title": "【検証】ダミーのフリーダイヤル番号を1,000件作ったら、平均119件が重複していた",
+   "author": "hashito",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "テスト",
+    "テストデータ",
+    "確率"
+   ],
+   "published_at": "2026-11-28T14:43:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/news_web3/items/6e7494cba093dd5b54b6",
+   "title": "DeFi Portfolio Tracker vs Spreadsheet for LP Position Records",
+   "author": "news_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T14:43:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jahilhakili/items/d1f8e95fa7381546e14c",
+   "title": "Seed phrase paper vs metal backup: choose safer wallet storage",
+   "author": "jahilhakili",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T14:43:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/brownsofts/items/7a1729e5250d6a00da5b",
+   "title": "公開前に潰しておきたい、中小規模サイトのチェックリスト",
+   "author": "brownsofts",
+   "score": 0,
+   "tags": [
+    "Web",
+    "SEO",
+    "HTML",
+    "チェックリスト"
+   ],
+   "published_at": "2026-11-28T14:42:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tatsumicro/items/517fcf0b9845b0a4df02",
+   "title": "AWS Certified Generative AI Developer - Professional の最後のツメ（検索・RAG 編）",
+   "author": "tatsumicro",
+   "score": 0,
+   "tags": [
+    "AWS認定試験",
+    "勉強メモ"
+   ],
+   "published_at": "2026-11-28T14:41:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yamori813/items/d8b47f430d906e8939cd",
+   "title": "NXPの功罪",
+   "author": "yamori813",
+   "score": 0,
+   "tags": [
+    "ポエム",
+    "NXP",
+    "電子工作"
+   ],
+   "published_at": "2026-11-28T14:31:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lam0321/items/a1f8e61ff66fdb7a6261",
+   "title": "面談の録音からスキルシートを作る AI を、Dify と Salesforce で作った",
+   "author": "lam0321",
+   "score": 0,
+   "tags": [
+    "Dify",
+    "生成AI",
+    "Salesforce",
+    "Node.js",
+    "bullmq"
+   ],
+   "published_at": "2026-11-28T14:30:58+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sakananana/items/37c9fd3b24b26a2be70b",
+   "title": "PostgreSQLの権限付与でつまづいたメモ",
+   "author": "sakananana",
+   "score": 0,
+   "tags": [
+    "PostgreSQL"
+   ],
+   "published_at": "2026-11-28T14:30:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yukihayama/items/daff313db5418211fe11",
+   "title": "RAGで型番・型式名が検索で引けない — ベクトルにBM25を足してRRFで統合した3ステップ",
+   "author": "yukihayama",
+   "score": 0,
+   "tags": [
+    "rag",
+    "Python",
+    "LLM",
+    "chromadb",
+    "BM25"
+   ],
+   "published_at": "2026-11-28T14:29:24+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tosumi-Qiita/items/a4d9646c245ad4ac579c",
+   "title": "個性(ペルソナ)と感情をもった対話AI「FureAI ペルソナ」を作ってみた(第5回/全6回)",
+   "author": "tosumi-Qiita",
+   "score": 0,
+   "tags": [
+    "PostgreSQL",
+    "RLS",
+    "Azure",
+    "GitHubActions",
+    "OIDC"
+   ],
+   "published_at": "2026-11-28T14:29:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/youwuzhangze/items/0f0cc02acd0f9508bdfd",
+   "title": "CTFに学ぶSSH接続",
+   "author": "youwuzhangze",
+   "score": 0,
+   "tags": [
+    "CTF",
+    "SSH"
+   ],
+   "published_at": "2026-11-28T14:28:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/RC_Airplane/items/42cc950eaf31cf012231",
+   "title": "Teensy 4.0でMPU6050は読めるのにサーボが動かない：状態と出力指令をログで切り分ける",
+   "author": "RC_Airplane",
+   "score": 0,
+   "tags": [
+    "Teensy",
+    "mpu6050",
+    "組み込み",
+    "debug",
+    "電子工作"
+   ],
+   "published_at": "2026-11-28T14:27:36+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/_shin_/items/42bde69030e8d4397fa1",
+   "title": "KiCad ガーバーデータ生成と基板発注手順まとめ",
+   "author": "_shin_",
+   "score": 0,
+   "tags": [
+    "KiCad",
+    "JLCPCB",
+    "基板設計",
+    "基板外注",
+    "回路設計"
+   ],
+   "published_at": "2026-11-28T14:23:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shotayagami/items/1ef910d23d167bd658df",
+   "title": "電話はどうつながるのか ― 自宅の電話局シリーズ 0：PBX を知らない人のための入門",
+   "author": "shotayagami",
+   "score": 0,
+   "tags": [
+    "asterisk",
+    "freepbx",
+    "VoIP",
+    "RaspberryPi",
+    "東京広域電話網"
+   ],
+   "published_at": "2026-11-28T14:19:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ken500/items/016be9b7be015d3767b3",
+   "title": "セッションCookieを保護するHttpOnly、Secure、SameSiteについて",
+   "author": "ken500",
+   "score": 0,
+   "tags": [
+    "Django",
+    "cookie"
+   ],
+   "published_at": "2026-11-28T14:18:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hiratak/items/310b0889ae6987aaef7f",
+   "title": "AWS Certified AI Business Strategist（AIB-C01）ベータ試験　合格体験記",
+   "author": "hiratak",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "AWS認定試験",
+    "AIB"
+   ],
+   "published_at": "2026-11-28T14:12:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/astrologynew/items/3a72b282e0d98929e5a9",
+   "title": "AstrologyNew：西洋古典占星術とヴェーダ占星術をひとつに。Mac・Windows対応、18言語のデスクトップアプリ",
+   "author": "astrologynew",
+   "score": 0,
+   "tags": [
+    "Astrology"
+   ],
+   "published_at": "2026-11-28T14:05:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sharia_bnb/items/91f15dd81fd82683d1c9",
+   "title": "Should I swap USDC or USDC.e on Arbitrum? Know the difference",
+   "author": "sharia_bnb",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T14:02:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/wtf/items/3ef2a8a1bf95bd7dc7a3",
+   "title": "ChromeOSのLinux環境でVS Codeに日本語入力：fcitx不要、必要だった起動オプションは3つ",
+   "author": "wtf",
+   "score": 0,
+   "tags": [
+    "ChromeOS",
+    "Crostini",
+    "VSCode",
+    "日本語",
+    "Chromebook"
+   ],
+   "published_at": "2026-11-28T14:01:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hex_build/items/f9d1bd656153611f78ca",
+   "title": "Minecraft Forge 1.20.1 × ローカルOllamaで「Verity JE 6.0.0」を動かす手順とVRAM・エラー対策まとめ",
+   "author": "hex_build",
+   "score": 0,
+   "tags": [
+    "ollama",
+    "minecraft",
+    "LLM",
+    "groq",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T13:56:55+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/taro-yamada/items/41fb3ca4d74d1e43aea2",
+   "title": "AWS全冠保持者がFDE Advancedを取得するまで ～初日の挫折と25日間のクールダウン～",
+   "author": "taro-yamada",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "AWS認定",
+    "生成AI",
+    "agenticai",
+    "FDE"
+   ],
+   "published_at": "2026-11-28T13:53:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/naoyukiyamax/items/b6185240a31d43f40def",
+   "title": "Access→MariaDB移行実践記 第5回｜本番は「止める → 照合 → 旧入口を閉じる → 開ける」",
+   "author": "naoyukiyamax",
+   "score": 0,
+   "tags": [
+    "access",
+    "mariadb",
+    "ODBC",
+    "データベース移行",
+    "運用"
+   ],
+   "published_at": "2026-11-28T13:52:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/naoyukiyamax/items/784c12f0a88021d08e8f",
+   "title": "Access→MariaDB移行実践記 第4回｜各PCの切り替えは「準備・確認・実行」に分ける",
+   "author": "naoyukiyamax",
+   "score": 0,
+   "tags": [
+    "access",
+    "mariadb",
+    "ODBC",
+    "PowerShell",
+    "配布"
+   ],
+   "published_at": "2026-11-28T13:51:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/naoyukiyamax/items/a87ef2794eabee95d1de",
+   "title": "Access→MariaDB移行実践記 第3回｜ODBCでつながった。なのに、入れた行が「#Deleted」",
+   "author": "naoyukiyamax",
+   "score": 0,
+   "tags": [
+    "access",
+    "mariadb",
+    "ODBC",
+    "データベース移行",
+    "トラブルシューティング"
+   ],
+   "published_at": "2026-11-28T13:50:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/naoyukiyamax/items/1897cc3b69df0af46530",
+   "title": "Access→MariaDB移行実践記 第2回｜20表・約28万行を移し、書いたデータを全部読み戻す",
+   "author": "naoyukiyamax",
+   "score": 0,
+   "tags": [
+    "access",
+    "mariadb",
+    "ODBC",
+    "データベース移行",
+    "Python"
+   ],
+   "published_at": "2026-11-28T13:49:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/naoyukiyamax/items/9843f2afa02630136f57",
+   "title": "Access→MariaDB移行実践記 第1回｜Accessを捨てずに、テーブルだけMariaDBへ移す",
+   "author": "naoyukiyamax",
+   "score": 0,
+   "tags": [
+    "access",
+    "mariadb",
+    "ODBC",
+    "データベース移行",
+    "NAS"
+   ],
+   "published_at": "2026-11-28T13:48:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fatepartner/items/9f9dfd7a83e461862278",
+   "title": "LLMに四柱推命を直接計算させると何が起きるか——5モデル・100件天文境界ベンチマークと日本UTC+9の1時間ズレ修正記録",
+   "author": "fatepartner",
+   "score": 0,
+   "tags": [
+    "LLM",
+    "MCP",
+    "TypeScript",
+    "四柱推命",
+    "ベンチマーク"
+   ],
+   "published_at": "2026-11-28T13:47:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tsuko5963/items/f6ec4a14f028d18c5ec8",
+   "title": "ラズベリーパイにOWASP Juice Shopをインストールして、OWASP ZAPでコマンドラインでスキャンする",
+   "author": "tsuko5963",
+   "score": 0,
+   "tags": [
+    "RaspberryPi",
+    "OWASP_Juice",
+    "OWASP_ZAP"
+   ],
+   "published_at": "2026-11-28T13:43:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yahagikimuthi/items/01970eb05cdeda13aac1",
+   "title": "std::unique_ptrの活用",
+   "author": "yahagikimuthi",
+   "score": 0,
+   "tags": [
+    "C++"
+   ],
+   "published_at": "2026-11-28T13:38:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yukisnow0704/items/ed2aa003fcef2a2a6a31",
+   "title": "TypeScript製の技術記事ダイジェストを Django + DRF で作り直す⑦:Next.js 16 で画面を作って API につなぐ",
+   "author": "yukisnow0704",
+   "score": 0,
+   "tags": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Django",
+    "tailwindcss"
+   ],
+   "published_at": "2026-11-28T13:36:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kirancom1011/items/89021e6c93f1e7557557",
+   "title": "Supabaseとは？ アプリの裏側（データの保管やログイン）を、まとめて用意できる、ソースコードが公開されたツールを、やさしく解説",
+   "author": "kirancom1011",
+   "score": 0,
+   "tags": [
+    "Supabase",
+    "OSS",
+    "Database",
+    "バックエンド"
+   ],
+   "published_at": "2026-11-28T13:30:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sajulhahul/items/ba2ad1aabc43d811073e",
+   "title": "What Does Signing a Solana Swap Transaction Approve? Scope",
+   "author": "sajulhahul",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T13:14:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/aletheia-jp/items/57cd167efc3109accecc",
+   "title": "AIエージェントの再試行は「失敗の種類」で分ける：3分類と、同じ失敗を繰り返さないための実装パターン",
+   "author": "aletheia-jp",
+   "score": 0,
+   "tags": [
+    "AIエージェント",
+    "Python",
+    "LLM",
+    "リトライ",
+    "運用"
+   ],
+   "published_at": "2026-11-28T13:09:46+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yangworks/items/cfab8c1dba05104ad015",
+   "title": "1ドル155円＋海外事務手数料＋SSO税で膨らむ海外SaaS稟議コストと、登録国外事業者T番号のチェック実務",
+   "author": "yangworks",
+   "score": 0,
+   "tags": [
+    "SaaS",
+    "インボイス制度",
+    "情シス",
+    "稟議",
+    "コスト管理"
+   ],
+   "published_at": "2026-11-28T13:08:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fukukei23/items/db2ab1a0d83124fa75f5",
+   "title": "Mixinで4,000行Pythonクラスを整理した",
+   "author": "fukukei23",
+   "score": 0,
+   "tags": [
+    "AI",
+    "VibeCoding",
+    "LLM"
+   ],
+   "published_at": "2026-11-28T13:07:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/TechStudioLab/items/0238e9861e9d6f9acd14",
+   "title": "納期優先の暫定対応を放置しない「見直し条件メモ」の4ステップ",
+   "author": "TechStudioLab",
+   "score": 0,
+   "tags": [
+    "GitHub",
+    "ソフトウェア設計",
+    "技術的負債",
+    "チーム開発"
+   ],
+   "published_at": "2026-11-28T13:03:24+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kailanireyna/items/c87cd52f5a37190b4bd2",
+   "title": "What Secures Funds Locked in the Polygon bridge: Exit Proofs",
+   "author": "kailanireyna",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T13:03:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/TSA2019/items/3b0a5492bb51c8fb2890",
+   "title": "【IBM Bob × ZABBIX接続】OpenTelemetryでOpen Libertyを監視しBobから読む",
+   "author": "TSA2019",
+   "score": 0,
+   "tags": [
+    "zabbix",
+    "opentelemetry",
+    "openliberty",
+    "MCP",
+    "IBMBob"
+   ],
+   "published_at": "2026-11-28T13:01:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/TSA2019/items/2a5c34dd76c04427582c",
+   "title": "【IBM Bob × ZABBIX接続】OpenTelemetryでOpen Libertyを監視しBobから読む",
+   "author": "TSA2019",
+   "score": 0,
+   "tags": [
+    "zabbix",
+    "opentelemetry",
+    "Liberty",
+    "MCP",
+    "IBMBob"
+   ],
+   "published_at": "2026-11-28T12:59:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Aki-Dortu/items/6f04c000a1610be024cd",
+   "title": "【GCP入門】Google Cloudの主要サービス一覧とAWSサービス比較【2026年版】",
+   "author": "Aki-Dortu",
+   "score": 0,
+   "tags": [
+    "GoogleCloud",
+    "AWS",
+    "初心者",
+    "Cloud"
+   ],
+   "published_at": "2026-11-28T12:52:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/takumats/items/e1161ccc707dfdb71352",
+   "title": "AWS re:Invent 2026に行ってきます！【出発前編】",
+   "author": "takumats",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "reinvent",
+    "reinvent2026"
+   ],
+   "published_at": "2026-11-28T12:43:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cedarharbor/items/8ce2d63faca0a2982299",
+   "title": "TRC20の決済画面で、EnergyレンタルとUSDTのQRコードを分ける",
+   "author": "cedarharbor",
+   "score": 0,
+   "tags": [
+    "Tron"
+   ],
+   "published_at": "2026-11-28T12:37:45+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/juna1013/items/2b8df49e91f6d6885ec7",
+   "title": "【Astro + satori】動的なOGP画像をつくろう",
+   "author": "juna1013",
+   "score": 0,
+   "tags": [
+    "OGP",
+    "astro",
+    "satori",
+    "文化祭"
+   ],
+   "published_at": "2026-11-28T12:37:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/_sasasaku_/items/f36c14eb9234e32491df",
+   "title": "SLA Breakdown by Assignmentでたらいまわしやボトルネックを見よう - ServiceNow",
+   "author": "_sasasaku_",
+   "score": 0,
+   "tags": [
+    "ServiceNow",
+    "ServiceNow小ネタ"
+   ],
+   "published_at": "2026-11-28T12:35:43+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Miyudachs/items/427abf6c0b09e93bc727",
+   "title": "🌱Power Appsほぼ未経験で農業AIハッカソンに挑戦した話",
+   "author": "Miyudachs",
+   "score": 0,
+   "tags": [
+    "CWBJ",
+    "hackathon"
+   ],
+   "published_at": "2026-11-28T12:33:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fuyunoki/items/d9fad1d25a7c5dd8d577",
+   "title": "【新卒エンジニア体験記】苦しい日もあった入社7か月の記録",
+   "author": "fuyunoki",
+   "score": 0,
+   "tags": [
+    "新卒エンジニア",
+    "1年目",
+    "体験談",
+    "AI",
+    "働き方"
+   ],
+   "published_at": "2026-11-28T12:28:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jonathanac/items/566c442a99edbb328122",
+   "title": "Token Approval Flow Checklist for a Dapp Swap: When to Send?",
+   "author": "jonathanac",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T12:24:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/czmilo/items/22e7a1fae3d7a1a00c3f",
+   "title": "React + SVGでプロトコル学習画面を作る：再生状態をデータから導く",
+   "author": "czmilo",
+   "score": 0,
+   "tags": [
+    "Network"
+   ],
+   "published_at": "2026-11-28T12:21:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jTakasuRyuji/items/86e6285af03d960b0b49",
+   "title": "AI エージェントにデプロイを任せたら、CloudFormation の罠を全部踏んだ",
+   "author": "jTakasuRyuji",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "CloudFormation",
+    "エージェンティックAI",
+    "HITL",
+    "バイブコーディング"
+   ],
+   "published_at": "2026-11-28T12:14:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/maees/items/21bb115adb63136cb290",
+   "title": "HTTP 402でAIがAPIを買う時代――再送で二重に払わない設計",
+   "author": "maees",
+   "score": 0,
+   "tags": [
+    "Java",
+    "AI",
+    "API",
+    "x402",
+    "冪等性"
+   ],
+   "published_at": "2026-11-28T12:09:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/subak36/items/b9101d463c3ed43e0a5e",
+   "title": "完全隔離（エアギャップ）環境で「インターネット」に接続する＃６【Webサービスの構築】",
+   "author": "subak36",
+   "score": 0,
+   "tags": [
+    "Linux",
+    "インフラ",
+    "サーバー"
+   ],
+   "published_at": "2026-11-28T12:07:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mrmrmr/items/568961b517a9fe91a2a3",
+   "title": "ノイズ除去：技術解説",
+   "author": "mrmrmr",
+   "score": 0,
+   "tags": [
+    "imagerestoration",
+    "Signalprocessing",
+    "DeepLearning",
+    "ニューラルネットワーク",
+    "vision"
+   ],
+   "published_at": "2026-11-28T12:07:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kanfutrooper/items/d2ee14da825a370fa1ab",
+   "title": "Struts を基本からまとめてみた【入門】",
+   "author": "kanfutrooper",
+   "score": 0,
+   "tags": [
+    "脆弱性",
+    "Java",
+    "Seasar2",
+    "struts2",
+    "ApacheStruts"
+   ],
+   "published_at": "2026-11-28T12:07:15+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Wenlo/items/844f3c0ef1582c67402c",
+   "title": "Pythonのログ解析を小さなプロジェクトに分ける：パーサーとunittest",
+   "author": "Wenlo",
+   "score": 0,
+   "tags": [
+    "初心者"
+   ],
+   "published_at": "2026-11-28T12:05:37+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hiraihayato8810/items/0000575ead44cf3e7761",
+   "title": "火震最大のイベント「S1222a」について色々観察しよう！",
+   "author": "hiraihayato8810",
+   "score": 0,
+   "tags": [
+    "火震",
+    "Python",
+    "ObsPy",
+    "火星探査",
+    "地球科学"
+   ],
+   "published_at": "2026-11-28T12:05:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nodokaha/items/d8402ebfa027530c0e7a",
+   "title": "脆弱なApacheを「檻」に入れたら、攻撃が全部空振りした（ShirudoのPHP2ShellテストをGuixのlaptopで回した記録）",
+   "author": "nodokaha",
+   "score": 0,
+   "tags": [
+    "Shirudo",
+    "Security",
+    "BPF",
+    "guix",
+    "PHP"
+   ],
+   "published_at": "2026-11-28T12:04:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mrrclb48z/items/f4a6b785a794d4835d70",
+   "title": "大人向け。1/4円弧上に直角「高校入試チャレンジ問題 四角形AOCDの面積は？」様を、sympy で計算と作図。",
+   "author": "mrrclb48z",
+   "score": 0,
+   "tags": [
+    "sympy",
+    "入試問題"
+   ],
+   "published_at": "2026-11-28T12:02:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/htpvdev/items/8d11a4a7288fb7da7373",
+   "title": "AI開発の知見について書き溜め",
+   "author": "htpvdev",
+   "score": 0,
+   "tags": [
+    "AI駆動開発"
+   ],
+   "published_at": "2026-11-28T11:59:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/gunaid123/items/46e56b98f9057c295777",
+   "title": "DBのあれこれ",
+   "author": "gunaid123",
+   "score": 0,
+   "tags": [
+    "ひとりごと"
+   ],
+   "published_at": "2026-11-28T11:59:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/satouyoshiaki/items/03f0bb4ae335ba70abac",
+   "title": "T3 Code で Antigravity を使っている人は v0.1.13 へ更新を",
+   "author": "satouyoshiaki",
+   "score": 0,
+   "tags": [
+    "T3Code",
+    "Antigravity",
+    "AIエージェント",
+    "Security"
+   ],
+   "published_at": "2026-11-28T11:55:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/listkigyou/items/f01212575a1f8be35251",
+   "title": "【PostgreSQL/Python】500万社規模の法人変更登記ストリームと倒産予兆シグナルをミリ秒単位で検知するCQRSイベント駆動パイプラインの設計",
+   "author": "listkigyou",
+   "score": 0,
+   "tags": [
+    "Python",
+    "PostgreSQL",
+    "データ分析",
+    "アーキテクチャ",
+    "FastAPI"
+   ],
+   "published_at": "2026-11-28T11:49:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masashi_214/items/30a8feed1adb675698e7",
+   "title": "Microchip PIC CLC & CLB  PICマイコンでプログラムを書かずに論理回路を作る",
+   "author": "masashi_214",
+   "score": 0,
+   "tags": [
+    "pic",
+    "CLC",
+    "CLB",
+    "FPGA",
+    "Verilog"
+   ],
+   "published_at": "2026-11-28T11:49:50+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Q11Q/items/d536d24d241a09c5529d",
+   "title": "2026年10月〜11月のAI数学証明ラッシュで、まともに評価できるのはたかだか3つしかない",
+   "author": "Q11Q",
+   "score": 0,
+   "tags": [
+    "lean",
+    "AI"
+   ],
+   "published_at": "2026-11-28T11:49:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Zunn/items/bef7c6b1567fb6a11f00",
+   "title": "【Java入門 - 実践編】ソースコードの管理と共有",
+   "author": "Zunn",
+   "score": 0,
+   "tags": [
+    "Java",
+    "Java入門"
+   ],
+   "published_at": "2026-11-28T11:48:46+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/AutoToolLab/items/2f064d114f1c7cbf8dee",
+   "title": "AIコーディングエージェントを安く安全に回す設計メモ：キャッシュ失効課金とDocker隔離の落とし穴、軽量VPSの選び方",
+   "author": "AutoToolLab",
+   "score": 0,
+   "tags": [
+    "AI",
+    "LLM",
+    "Docker",
+    "vps",
+    "Security"
+   ],
+   "published_at": "2026-11-28T11:46:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/banji-_tgr/items/054b56627cfe7b22879f",
+   "title": " Unityでレイマーチング！こんなの作ってみたい！",
+   "author": "banji-_tgr",
+   "score": 0,
+   "tags": [
+    "Unity",
+    "RayTracing",
+    "Raymarching"
+   ],
+   "published_at": "2026-11-28T11:33:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/1passpone--com/items/da04e2d426992fbb71a8",
+   "title": "生成AIパスポートの新旧シラバスを語の単位で突き合わせてみた（自作の照合で、旧220語のうち90語は新シラバスに無かった）",
+   "author": "1passpone--com",
+   "score": 0,
+   "tags": [
+    "生成AI",
+    "JavaScript",
+    "テキスト処理",
+    "資格",
+    "生成AIパスポート"
+   ],
+   "published_at": "2026-11-28T11:31:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/satouyoshiaki/items/07a3dc19b2db6f63e25d",
+   "title": "AIチャットが途中で切れる本当の理由 コンテキストウィンドウ35万トークンを実測した",
+   "author": "satouyoshiaki",
+   "score": 0,
+   "tags": [
+    "Muse",
+    "LLM",
+    "AIエージェント",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T11:31:47+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/AutoToolLab/items/6a199e2a3169a60eb4c9",
+   "title": "# M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化し、メモリ消費を約9割削った実測ログ",
+   "author": "AutoToolLab",
+   "score": 0,
+   "tags": [
+    "Mac",
+    "AppleSilicon",
+    "LLM",
+    "llama.cpp",
+    "ローカルLLM"
+   ],
+   "published_at": "2026-11-28T11:25:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/0xNurstar/items/ad5070cb782b876bde45",
+   "title": "1Password はたった 1 つの GitHub アカウントから侵害された — 漏れたもの、守られたもの、チームが確認すべきこと",
+   "author": "0xNurstar",
+   "score": 0,
+   "tags": [
+    "1Password",
+    "AI",
+    "Security"
+   ],
+   "published_at": "2026-11-28T11:23:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/bebebefu/items/8232e6ac203f82d483e5",
+   "title": "ヒューマノイド（Unitree G1）を OpenRMF のフリートにする（クレーン × ヒューマノイド × OpenRMF 2/4）",
+   "author": "bebebefu",
+   "score": 0,
+   "tags": [
+    "ROS2",
+    "Open-RMF",
+    "Gazebo",
+    "Unitree",
+    "Humanoid"
+   ],
+   "published_at": "2026-11-28T11:21:41+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/IT-love-pug/items/39f20db2ccd873d63cb6",
+   "title": "Pythonの型ヒント入門：mypyで型チェックを回す書き方と実務での使いどころ",
+   "author": "IT-love-pug",
+   "score": 0,
+   "tags": [
+    "Python",
+    "mypy",
+    "型ヒント",
+    "初心者",
+    "FastAPI"
+   ],
+   "published_at": "2026-11-28T11:16:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Kairi_Hatoba/items/c7cc4e02cde976197100",
+   "title": "【忘備録】Public NTP[公開NTPサーバ]一覧",
+   "author": "Kairi_Hatoba",
+   "score": 0,
+   "tags": [
+    "ntp",
+    "備忘録"
+   ],
+   "published_at": "2026-11-28T11:15:15+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/youwuzhangze/items/cb4dad7ed8e813dcb091",
+   "title": "CyLab Security Academy（旧PicoCTF）を始めてみよう",
+   "author": "youwuzhangze",
+   "score": 0,
+   "tags": [
+    "Security",
+    "CTF"
+   ],
+   "published_at": "2026-11-28T11:09:43+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/k2_naka/items/044d185efa0762189af3",
+   "title": "ハニーポットの観測結果を「サイバー攻撃の実態」として公開する際の注意点 — 攻撃観測ダッシュボード byGMOの保存HTMLを検証する",
+   "author": "k2_naka",
+   "score": 0,
+   "tags": [
+    "Security",
+    "ハニーポット",
+    "サイバー攻撃",
+    "可視化",
+    "統計学"
+   ],
+   "published_at": "2026-11-28T11:09:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/aman179102/items/5581e22f4e99eee0324d",
+   "title": "【Python】AsyncIO vs ThreadPool vs ProcessPool：実務で迷わない並行処理アーキテクチャ選定",
+   "author": "aman179102",
+   "score": 0,
+   "tags": [
+    "Python",
+    "FastAPI",
+    "asyncio",
+    "アーキテクチャ"
+   ],
+   "published_at": "2026-11-28T11:08:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masatomoto-cmyk/items/361b174db78a3516b962",
+   "title": "Macが止まって定期投稿に穴があいた日を、gitの履歴から探して埋める",
+   "author": "masatomoto-cmyk",
+   "score": 0,
+   "tags": [
+    "個人開発",
+    "自動化",
+    "Git",
+    "Python",
+    "SEO"
+   ],
+   "published_at": "2026-11-28T11:06:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/atakahashi35/items/8f247b052f4593280105",
+   "title": "プレースホルダとは？",
+   "author": "atakahashi35",
+   "score": 0,
+   "tags": [
+    "情報処理技術者試験",
+    "情報処理安全確保支援士",
+    "プレースホルダー",
+    "SQLインジェクション"
+   ],
+   "published_at": "2026-11-28T11:00:36+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/donna_web3/items/a6d8ca884b89a3ab6b4a",
+   "title": "Wallet Signature Request Fields for a DEX Order: What Each Means",
+   "author": "donna_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T10:58:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/KingHAL0/items/4ee6e30a7adef2a30cfe",
+   "title": "好成績のバックテストを疑う3つの確かめ方：期間を広げる、株式比率を揃える、銘柄の並び順を変える",
+   "author": "KingHAL0",
+   "score": 0,
+   "tags": [
+    "AI",
+    "backtest",
+    "Finance",
+    "Python",
+    "LLM"
+   ],
+   "published_at": "2026-11-28T10:53:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sorahotate/items/963ce4b0833d61522a0d",
+   "title": "サーバー不要・単一HTMLファイルで完結する業務Webアプリの実装パターン（UMDテスト分離・BOM付CSV・@media print帳票）",
+   "author": "sorahotate",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "CSV",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T10:53:14+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/minitomato/items/bb64cdc85c8b00b8732e",
+   "title": "中学生とエディタ戦争とVimと",
+   "author": "minitomato",
+   "score": 0,
+   "tags": [
+    "Vim",
+    "中学生",
+    "中学生プログラマー",
+    "初心者向け"
+   ],
+   "published_at": "2026-11-28T10:52:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kataoka_se_sionic/items/a17bb4b2a75ba3596978",
+   "title": "JRAのレース映像とパトロール映像を音声の相関で同期させる",
+   "author": "kataoka_se_sionic",
+   "score": 0,
+   "tags": [
+    "競馬",
+    "numpy",
+    "相関係数",
+    "相関分析"
+   ],
+   "published_at": "2026-11-28T10:51:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fumitakaojima/items/87fb6994e198bc4bd4fc",
+   "title": "GitHub Actionsは成功なのにAI新聞が発行されない：6回の実行ログから学んだこと",
+   "author": "fumitakaojima",
+   "score": 0,
+   "tags": [
+    "生成AI",
+    "Python",
+    "GitHubActions",
+    "cloudflare",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T10:51:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sorahotate/items/55257c3e2a6d6d109ebd",
+   "title": "Windows標準PowerShell 5.1だけでExcel文字化けゼロCSV出力・-WhatIf安全リネーム・SHA256重複検出を行う実務スニペット集",
+   "author": "sorahotate",
+   "score": 0,
+   "tags": [
+    "PowerShell",
+    "Windows",
+    "CSV",
+    "業務自動化",
+    "Excel"
+   ],
+   "published_at": "2026-11-28T10:51:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/taiga-kawakubo/items/8c024d988554cfcb8290",
+   "title": "【学習ログ】【Laravel】クロージャ・コンストラクタ・Collection の扱いをキューのテストで学んだ",
+   "author": "taiga-kawakubo",
+   "score": 0,
+   "tags": [
+    "タグ案：`Laravel`",
+    "`PHP`",
+    "`初心者`"
+   ],
+   "published_at": "2026-11-28T10:49:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sin-aiagent/items/0616d0515ae46fedfb23",
+   "title": "AIからGoogle Workspace APIを呼ぶコードの棚卸し：2027年2月1日のMCP必須化に備える",
+   "author": "sin-aiagent",
+   "score": 0,
+   "tags": [
+    "MCP",
+    "GoogleWorkspace",
+    "GmailApi",
+    "Python",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T10:48:24+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sionic_issa/items/88964c1ab748f7567c4a",
+   "title": "AIに虫眼鏡を渡したら、最安モデルが最上位モデルに勝った",
+   "author": "sionic_issa",
+   "score": 0,
+   "tags": [
+    "生成AI",
+    "Claude",
+    "画像認識",
+    "AIエージェント",
+    "Python"
+   ],
+   "published_at": "2026-11-28T10:42:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Rapls/items/446efcce71dad7d93099",
+   "title": "Sec-Fetch-Site は、同じサイトに戻るリンクでも、途中で別のサイトを通ると cross-site になります【Chromium 153 で4つの値を実測】",
+   "author": "Rapls",
+   "score": 0,
+   "tags": [
+    "HTTP",
+    "Security",
+    "Chrome",
+    "csrf",
+    "Playwright"
+   ],
+   "published_at": "2026-11-28T10:38:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/LaconicLeon/items/0d1bab7886b57761f9ce",
+   "title": "モールス符号を整数キーにするときは先頭の0を失わない",
+   "author": "LaconicLeon",
+   "score": 0,
+   "tags": [
+    "JavaScript"
+   ],
+   "published_at": "2026-11-28T10:37:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lilly2/items/ec980539b69da64d3915",
+   "title": "Thirdweb Chainlist or Chainlist.org: Which RPC Gets Saved?",
+   "author": "lilly2",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T10:36:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chooser/items/74db2a4fcd03abe7008a",
+   "title": "Claude で作ったツールを Mac や Windows のアプリとして入れる ── Install as app の入れ方と消し方",
+   "author": "chooser",
+   "score": 0,
+   "tags": [
+    "AI",
+    "Claude",
+    "Anthropic",
+    "macOS",
+    "業務効率化"
+   ],
+   "published_at": "2026-11-28T10:35:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/MeghanWorthington/items/8332a7bbc3347e9f8f48",
+   "title": "ASEWQ",
+   "author": "MeghanWorthington",
+   "score": 0,
+   "tags": [
+    "Swift"
+   ],
+   "published_at": "2026-11-28T10:33:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yamafifa/items/2f193e7800aa6ca44899",
+   "title": "MySQL の LIKE を Elasticsearch にしたら100倍速く、ヒット件数がずれた件",
+   "author": "yamafifa",
+   "score": 0,
+   "tags": [
+    "Elasticsearch",
+    "MySQL",
+    "Unicode",
+    "全文検索",
+    "SQL"
+   ],
+   "published_at": "2026-11-28T10:30:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kirancom1011/items/88b36546e1f8c7dec0dc",
+   "title": "VoiceInkとは？ 話した声を、自分のMacの中で文字にする、ソースコードが公開されたアプリを、やさしく解説",
+   "author": "kirancom1011",
+   "score": 0,
+   "tags": [
+    "VoiceInk",
+    "OSS",
+    "音声入力",
+    "Mac"
+   ],
+   "published_at": "2026-11-28T10:30:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Sidejob/items/372e1cbfd5a22d8800ce",
+   "title": "Dify Enterprise 社内展開——権限設計と3つの注意点（2026年）",
+   "author": "Sidejob",
+   "score": 0,
+   "tags": [
+    "Dify",
+    "AI",
+    "企業IT",
+    "LLM",
+    "権限設計"
+   ],
+   "published_at": "2026-11-28T10:30:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mahaya123/items/1c457bbb3a9a4dbe6284",
+   "title": "電子回路のテスト",
+   "author": "mahaya123",
+   "score": 0,
+   "tags": [
+    "電気回路"
+   ],
+   "published_at": "2026-11-28T10:21:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ethelerlo_WEB3/items/66277809cc715819d963",
+   "title": "How to Provide Liquidity to a DEX Pool Step by Step",
+   "author": "ethelerlo_WEB3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T10:15:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/GinaGorman/items/e105f2b76c23a95d2fee",
+   "title": "ASWET",
+   "author": "GinaGorman",
+   "score": 0,
+   "tags": [
+    "Swift"
+   ],
+   "published_at": "2026-11-28T10:13:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ksato_itlab/items/4ba598481c6343811e12",
+   "title": "Intune で BitLocker を配る前に、既存端末の暗号化方式を確かめる（XTS-AES 128 と 256 の食い違い）",
+   "author": "ksato_itlab",
+   "score": 0,
+   "tags": [
+    "Windows",
+    "Intune",
+    "BitLocker",
+    "Security",
+    "情シス"
+   ],
+   "published_at": "2026-11-28T10:10:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/dafeiyu/items/27d4101979d2f7812edc",
+   "title": "C# で Windows のアプリ別オーディオルーティングを実装する ― WASAPI と .NET 10 Native AOT による個人開発",
+   "author": "dafeiyu",
+   "score": 0,
+   "tags": [
+    "C#",
+    "dotnet",
+    "Windows",
+    "WASAPI",
+    "NativeAOT"
+   ],
+   "published_at": "2026-11-28T10:03:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mahaya123/items/08cbfb2e174d421fe27d",
+   "title": "MTBF（平均故障間隔）の計算方法を例題で理解する",
+   "author": "mahaya123",
+   "score": 0,
+   "tags": [
+    "統計学"
+   ],
+   "published_at": "2026-11-28T10:02:55+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/revsystem/items/a514bd52022df8d493df",
+   "title": "Grok Bot に Backlog MCP サーバーをつないで課題を管理する",
+   "author": "revsystem",
+   "score": 0,
+   "tags": [
+    "GrokBot",
+    "Backlog"
+   ],
+   "published_at": "2026-11-28T10:02:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/leomarokun/items/2abf4dd7e5aae99e271b",
+   "title": "AWS ユーザー向け Google Cloud ロードバランサ入門：世界中を「1つの IP」で受けられる",
+   "author": "leomarokun",
+   "score": 0,
+   "tags": [
+    "GoogleCloud",
+    "LoadBalancing",
+    "CloudLoadBalancing",
+    "ALB",
+    "AWS"
+   ],
+   "published_at": "2026-11-28T09:56:36+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kameda05/items/00d370495d251889cdc1",
+   "title": "AIエージェントの危険性、自覚してますか？",
+   "author": "kameda05",
+   "score": 0,
+   "tags": [
+    "AIエージェント",
+    "セキュリティ対策"
+   ],
+   "published_at": "2026-11-28T09:56:34+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shun_nishi/items/05a97b2c460d34e4e20f",
+   "title": "Zorin OS + WineでWindows版LINEを動かそうとしたけどダメだった（2026.11）",
+   "author": "shun_nishi",
+   "score": 0,
+   "tags": [
+    "LINE",
+    "Linux",
+    "ZorinOS"
+   ],
+   "published_at": "2026-11-28T09:52:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/h06183113/items/282d693dfa91374c9e99",
+   "title": "What is the Sui blockchain used for? Objects and parallelism",
+   "author": "h06183113",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T09:50:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/LaconicLeon/items/b593f409bb3d9a39fa2a",
+   "title": "ShotcutのMLTを開き直した前後でカット位置を確認する",
+   "author": "LaconicLeon",
+   "score": 0,
+   "tags": [
+    "shotcut",
+    "ffmpeg"
+   ],
+   "published_at": "2026-11-28T09:46:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shiida-tech/items/c38f27e9a8bc38182391",
+   "title": "【初学者向け】AWS CloudFrontについて調べてみた",
+   "author": "shiida-tech",
+   "score": 0,
+   "tags": [
+    "AWS"
+   ],
+   "published_at": "2026-11-28T09:40:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/harupython/items/9a5e9acc3eeb9ecc7e31",
+   "title": "【GTA5 Enhanced】LSPDFRとMenyooを共存させ、BATで起動を自動化してみた",
+   "author": "harupython",
+   "score": 0,
+   "tags": [
+    "GTA5",
+    "PowerShell",
+    "Windows",
+    "bat",
+    "自動化"
+   ],
+   "published_at": "2026-11-28T09:39:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/t_labo/items/0cbdb876a9bf7f945610",
+   "title": "「再実行したら通った」をやめる：flaky テストを100%落としてから直す（Python実測）",
+   "author": "t_labo",
+   "score": 0,
+   "tags": [
+    "Python",
+    "テスト",
+    "unittest",
+    "CI",
+    "並行処理"
+   ],
+   "published_at": "2026-11-28T09:35:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/qwezzy721/items/e1f5340d0a6ddb709e72",
+   "title": "訪日旅行者向けeSIMの見積りをAIエージェントに返す：Tutu eSIMとのパイロットで注文をどう数えるか",
+   "author": "qwezzy721",
+   "score": 0,
+   "tags": [
+    "eSIM",
+    "MCP",
+    "AIエージェント",
+    "API",
+    "訪日"
+   ],
+   "published_at": "2026-11-28T09:30:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/RyoK73/items/cf7b58ec5158d3f8f173",
+   "title": "【Steam/Linux】ゲーム終了時にセーブデータを自動でGitHubへバックアップする仕組みを作った",
+   "author": "RyoK73",
+   "score": 0,
+   "tags": [
+    "ゲーム",
+    "バックアップ",
+    "Linux",
+    "steam"
+   ],
+   "published_at": "2026-11-28T09:25:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cryptotalkexpert/items/93946089a7cdc5189987",
+   "title": "Pool Factory vs Pool Registry in an AMM: Where to Query",
+   "author": "cryptotalkexpert",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T09:25:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/brugmanmandie/items/7088c46cf7faf6716401",
+   "title": "Why Bridges Wait for Block Confirmations Before Minting: Finality",
+   "author": "brugmanmandie",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T09:23:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ken500/items/965d5bc49f24eaa6fa47",
+   "title": "Djangoで認証してログイン状態を維持する流れ",
+   "author": "ken500",
+   "score": 0,
+   "tags": [
+    "login"
+   ],
+   "published_at": "2026-11-28T09:14:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/felix-jp-studio/items/82b5e1333240405e56a3",
+   "title": "プレビューと本番で環境変数を安全に切り替えるGitHub Actions入門",
+   "author": "felix-jp-studio",
+   "score": 0,
+   "tags": [
+    "GitHubActions",
+    "CI",
+    "Docker",
+    "初心者"
+   ],
+   "published_at": "2026-11-28T09:12:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sponge841841/items/e6992cb455a80670d329",
+   "title": "unkernelとは？LinuxをWebAssemblyでブラウザ内実行する仕組みと仮想マシンとの違い",
+   "author": "sponge841841",
+   "score": 0,
+   "tags": [
+    "Linux",
+    "WebAssembly",
+    "wasm",
+    "JavaScript",
+    "Virtualization"
+   ],
+   "published_at": "2026-11-28T09:10:46+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yoxi957/items/4c0e6eb5b67e8f961171",
+   "title": "280B/活性14Bの軽量MoEや1Mコンテキスト時代のAI開発で、ローカル再現性をどう保つべきか",
+   "author": "yoxi957",
+   "score": 0,
+   "tags": [
+    "AILLM個人開発"
+   ],
+   "published_at": "2026-11-28T09:10:35+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Ethereal-Kardia/items/d136176a86b54ce2c099",
+   "title": "ThinkCentre M720q と Kodi で「PC 感ゼロ」の家電風メディアプレイヤーを作り込んだ話。",
+   "author": "Ethereal-Kardia",
+   "score": 0,
+   "tags": [
+    "proxmox",
+    "kodi",
+    "Thinkcentre",
+    "Linux",
+    "自宅サーバー"
+   ],
+   "published_at": "2026-11-28T09:09:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tanakanekosuke/items/95c315a563b765d24ccc",
+   "title": "【海外テック動向】個人開発の極意から高度LLM活用、システム設計の思想まで学ぶ最新トレンド3選",
+   "author": "tanakanekosuke",
+   "score": 0,
+   "tags": [
+    "Python",
+    "GitHub",
+    "AI",
+    "Trend"
+   ],
+   "published_at": "2026-11-28T09:01:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/maverick7775/items/0bfccc1a40871bd29100",
+   "title": "LINE Notify の代わりに ntfy を使ったら、curl 1 行でスマホが鳴るようになった（Alexa で「パパのスマホを鳴らして」もできた）",
+   "author": "maverick7775",
+   "score": 0,
+   "tags": [
+    "ntfy",
+    "通知",
+    "Android",
+    "Alexa",
+    "lambda"
+   ],
+   "published_at": "2026-11-28T09:00:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yamada64/items/06a869765686753365ec",
+   "title": "「Java・JDBC・重量級DWHありき」のデータ基盤を見直す：Parquet + DuckDB + dbt で作る軽量・高速アーキテクチャ",
+   "author": "yamada64",
+   "score": 0,
+   "tags": [
+    "Parquet",
+    "duckdb",
+    "dbt-v2",
+    "UV"
+   ],
+   "published_at": "2026-11-28T08:57:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/R_Takei/items/b7f3ea339a163cae4ddf",
+   "title": "【初心者向け】Taniumとは？エンドポイント管理の背景・仕組み・競合製品との違いを解説",
+   "author": "R_Takei",
+   "score": 0,
+   "tags": [
+    "初心者",
+    "Security",
+    "インフラ",
+    "Tanium",
+    "セキュリティ対策"
+   ],
+   "published_at": "2026-11-28T08:55:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/subak36/items/bb4218f8ae094acc44a7",
+   "title": "完全隔離（エアギャップ）環境で「インターネット」に接続する＃５【SMTPサービスの構築】",
+   "author": "subak36",
+   "score": 0,
+   "tags": [
+    "Linux",
+    "インフラ",
+    "サーバー"
+   ],
+   "published_at": "2026-11-28T08:46:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/aotan083/items/d9e93078c17b58ec42ab",
+   "title": "ファイル操作やフォルダー閲覧の UI(CXComponents) ",
+   "author": "aotan083",
+   "score": 0,
+   "tags": [
+    "IT",
+    "OSS",
+    "AI",
+    "Delphi",
+    "Lazarus"
+   ],
+   "published_at": "2026-11-28T08:42:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/YuukiYoshida/items/e4da85cff70b4721487a",
+   "title": "Three.jsのPerspectiveCameraとOrthographicCameraの使い分けまとめ",
+   "author": "YuukiYoshida",
+   "score": 0,
+   "tags": [
+    "three.js",
+    "WebGL",
+    "JavaScript",
+    "3D",
+    "初心者向け"
+   ],
+   "published_at": "2026-11-28T08:42:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/data-maco/items/2f5c0d61e5443618efbf",
+   "title": "【DataMagic】ちょっとブレイク！共通コンポーネントを抽出条件でも使ってみた",
+   "author": "data-maco",
+   "score": 0,
+   "tags": [
+    "DataMagic",
+    "HULFT",
+    "初心者",
+    "ETL",
+    "データ加工"
+   ],
+   "published_at": "2026-11-28T08:32:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/leomarokun/items/9555563ab96172654f7e",
+   "title": "Amazon Cognito のセッション管理でログイン中のセッションを 1 つだけ失効させる",
+   "author": "leomarokun",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "cognito",
+    "認証",
+    "セッション管理",
+    "awscli"
+   ],
+   "published_at": "2026-11-28T08:31:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/AZRES/items/b9668bcf530edd568d92",
+   "title": "自社エンジンのHD-2Dライティング — 昼夜サイクル、Blender直結ライト、セルシェーディング",
+   "author": "AZRES",
+   "score": 0,
+   "tags": [
+    "ゲーム開発",
+    "ゲームエンジン",
+    "C#",
+    "3DCG",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T08:28:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/perumal-apps4pro/items/047b396e03cfaad788bd",
+   "title": "How to Create and Reuse Custom Templates in Microsoft Planner",
+   "author": "perumal-apps4pro",
+   "score": 0,
+   "tags": [
+    "MicrosoftPlanner",
+    "Microsoft365",
+    "SharePoint",
+    "projectmanagement",
+    "Workflow"
+   ],
+   "published_at": "2026-11-28T08:23:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/zhao-xy/items/5d84adbc21b6e063de2c",
+   "title": "Ubuntuのaptとsnapの違いとは？仕組みと使い分けを解説",
+   "author": "zhao-xy",
+   "score": 0,
+   "tags": [
+    "Ubuntu",
+    "Linux",
+    "apt",
+    "Snap"
+   ],
+   "published_at": "2026-11-28T08:19:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fumitakaojima/items/d39ae06de44b492de428",
+   "title": "月額0円を目指してAI新聞の自動発行システムを開発してみた",
+   "author": "fumitakaojima",
+   "score": 0,
+   "tags": [
+    "個人開発",
+    "生成AI",
+    "cloudflare",
+    "GitHubActions",
+    "astro"
+   ],
+   "published_at": "2026-11-28T08:18:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kouki_miura/items/df02b4b06317dc65aeed",
+   "title": "#2: Kubernetes + HAProxy + cert-managerで実現する、Let's Encrypt証明書の取得・自動更新入門",
+   "author": "kouki_miura",
+   "score": 0,
+   "tags": [
+    "kubernetes",
+    "haproxy",
+    "cert-manager",
+    "Let’sEncrypt"
+   ],
+   "published_at": "2026-11-28T08:08:45+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/YoshiYasuda/items/f7bd3114ee9e8fad8f94",
+   "title": "最適化結果が気になって仕方なかった頃の話",
+   "author": "YoshiYasuda",
+   "score": 0,
+   "tags": [
+    "#ソフトウェア開発",
+    "#C言語",
+    "#組み込み開発",
+    "#コンパイラ",
+    "#最適化"
+   ],
+   "published_at": "2026-11-28T08:07:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/DerekFowler/items/d8f05a61615110ba2c6a",
+   "title": "缶ラップのピクセル指定とパウチの展開配置、PNG・MP4出力を整理する",
+   "author": "DerekFowler",
+   "score": 0,
+   "tags": [
+    "3D",
+    "Design"
+   ],
+   "published_at": "2026-11-28T07:58:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/CryptoExplorer/items/8de483cb5c5d877fb1a4",
+   "title": "What Is a Gas Fee in Crypto? How to Budget It",
+   "author": "CryptoExplorer",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:55:09+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kamimura0000/items/a7ede5cc44246e266fde",
+   "title": "DEMと公開筆界で沢沿いの土地を探す：SAWAの地形解析とWeb地図設計",
+   "author": "kamimura0000",
+   "score": 0,
+   "tags": [
+    "GIS",
+    "Python",
+    "地理空間情報",
+    "MapLibre",
+    "地形解析"
+   ],
+   "published_at": "2026-11-28T07:53:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/projectkanibot/items/6a22e5c5664647eea025",
+   "title": "QR作成・読み込みLINEボット",
+   "author": "projectkanibot",
+   "score": 0,
+   "tags": [
+    "linebot",
+    "QRコード",
+    "無料ツール",
+    "作成",
+    "読み込み"
+   ],
+   "published_at": "2026-11-28T07:49:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/receiptroller/items/74425b6dad5fd52e41e1",
+   "title": "DBを暗号化しても、DBを読める人には読める",
+   "author": "receiptroller",
+   "score": 0,
+   "tags": [
+    "Security",
+    "個人情報",
+    "設計",
+    "Database",
+    "暗号化"
+   ],
+   "published_at": "2026-11-28T07:48:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ham-nao/items/ae3df42fe39d61717e8e",
+   "title": "【API設計】一括操作APIの設計：一部だけ失敗したときにどう返すか",
+   "author": "ham-nao",
+   "score": 0,
+   "tags": [
+    "API",
+    "rest",
+    "設計",
+    "Java",
+    "SpringBoot"
+   ],
+   "published_at": "2026-11-28T07:45:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shinfrom/items/7333329395263b46e793",
+   "title": "【2026年11月版】Tableau Publicのアカウント作成とインストール手順（Windows）",
+   "author": "shinfrom",
+   "score": 0,
+   "tags": [
+    "Tableau"
+   ],
+   "published_at": "2026-11-28T07:45:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/elliottnix/items/239e2590170130c5e00d",
+   "title": "Monad bridge Automatic Relay vs Manual Claim: Who Pays Gas?",
+   "author": "elliottnix",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:43:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ham-nao/items/de3b82711318db35e1e9",
+   "title": "【API設計】後方互換性を壊さずにAPIを変える：バージョンを上げる前にできること",
+   "author": "ham-nao",
+   "score": 0,
+   "tags": [
+    "API",
+    "rest",
+    "設計",
+    "Java",
+    "SpringBoot"
+   ],
+   "published_at": "2026-11-28T07:43:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sydneymich/items/efb12fdf07bd67b35ab7",
+   "title": "How Cross-Chain Bridges Work: Locking, Minting, and Swapping",
+   "author": "sydneymich",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:43:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/komiyasa/items/960a7c9f1d854fb6b989",
+   "title": "データは動かさず、AI の入口を増やす ― Azure NetApp Files × Fabric × Foundry IQ で開発部門のナレッジをエージェントに届ける",
+   "author": "komiyasa",
+   "score": 0,
+   "tags": [
+    "AzureNetAppFiles",
+    "MicrosoftFabric",
+    "MicrosoftFoundry"
+   ],
+   "published_at": "2026-11-28T07:41:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shimizu_koki/items/7fa854ff5ed25fc1c728",
+   "title": "CMSは欲しい。でもWordPressは使いたくない。",
+   "author": "shimizu_koki",
+   "score": 0,
+   "tags": [
+    "astro",
+    "CMS",
+    "TypeScript",
+    "microCMS",
+    "WordPress"
+   ],
+   "published_at": "2026-11-28T07:39:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/AninditaKumar/items/786b4db394f49adea1e7",
+   "title": "NSE7_CDS_AR-7.6 Technical Guide: FortiGate HA in AWS and Azure, Terraform Routes, SDN Connectors and Cloud Troubleshooting",
+   "author": "AninditaKumar",
+   "score": 0,
+   "tags": [
+    "Fortinet",
+    "fortigate",
+    "AWS",
+    "Azure",
+    "Terraform"
+   ],
+   "published_at": "2026-11-28T07:39:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kailanireyna/items/c045d5c88a3ea8860a73",
+   "title": "How to Swap or Bridge Fee-on-Transfer Tokens Reliably",
+   "author": "kailanireyna",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:37:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jonathanac/items/d0be590d67f9a2d7560e",
+   "title": "Why does receiving a token on Solana cost rent? SOL is returned",
+   "author": "jonathanac",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:37:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masahiroteraoka/items/5ef8cd2ebf6757764dcc",
+   "title": "計算資源とローカルで動くAIツールの話",
+   "author": "masahiroteraoka",
+   "score": 0,
+   "tags": [
+    "AdventCalendar",
+    "Gb10",
+    "動画生成",
+    "LLM",
+    "PyTorch"
+   ],
+   "published_at": "2026-11-28T07:36:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ryomasakamoto1461/items/174c1846869295a6158e",
+   "title": "外部サーバーへデータを一切送らない！100%ブラウザ完結の無料Webツール集「Liora Tools」のフロントエンド設計",
+   "author": "ryomasakamoto1461",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "Web開発",
+    "フロントエンド",
+    "プライバシー",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T07:33:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lilly2/items/4cdbc7828a0052f444fd",
+   "title": "Bridge Aggregator Smart Contract Risk: Router and Bridge Exposure",
+   "author": "lilly2",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:33:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kirancom1011/items/28800dd9d11a80c31e37",
+   "title": "Proton Lumoとは？ やりとりを暗号化して保存する、ソースコードが公開されたAIチャットを、やさしく解説",
+   "author": "kirancom1011",
+   "score": 0,
+   "tags": [
+    "ProtonLumo",
+    "OSS",
+    "AI",
+    "チャット"
+   ],
+   "published_at": "2026-11-28T07:30:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/elliottnix/items/a3cb0d218d37b63418da",
+   "title": "Why does a bridge transaction use more gas? Trace the costs",
+   "author": "elliottnix",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:25:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sydneymich/items/dd72ee3e7d09017ec3ee",
+   "title": "How to Send a Small Test Before a Large Bridge Transfer",
+   "author": "sydneymich",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:21:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/winston_web3/items/9f1f75dde500d138c3ca",
+   "title": "Swap Before Bridging or After Bridging: Which Costs Less?",
+   "author": "winston_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:09:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nuts_i77/items/a4e413cb4ca16b55b089",
+   "title": "SQLite のログを改ざん検知できるようにする ― HMAC チェーンと、それでも守れないもの",
+   "author": "nuts_i77",
+   "score": 0,
+   "tags": [
+    "Security",
+    "監査ログ",
+    "SQLite",
+    "C#",
+    "改ざん検知"
+   ],
+   "published_at": "2026-11-28T07:04:46+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/judygonzalez/items/0953e775aa11b40701ac",
+   "title": "The Strategic Power of AI in Building Successful Products for the Future",
+   "author": "judygonzalez",
+   "score": 0,
+   "tags": [
+    "#artificialintelligence",
+    "#AIProductDevelopment",
+    "#AIProductStrategy",
+    "#AIInnovation",
+    "#FutureOfAI"
+   ],
+   "published_at": "2026-11-28T07:01:47+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/felixblevi/items/fcca588a66b53a4ac558",
+   "title": "Why Is My Bridge Transfer So Expensive? Cost Drivers",
+   "author": "felixblevi",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T07:01:43+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ts_botchan_14/items/df7a8be499623319465d",
+   "title": "ChromeOSでLinux開発環境を有効にする【初学者向け】",
+   "author": "ts_botchan_14",
+   "score": 0,
+   "tags": [
+    "ChromeOS",
+    "Crostini",
+    "VSCode",
+    "初学者",
+    "初心者"
+   ],
+   "published_at": "2026-11-28T07:01:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jay_jp/items/c1e2a20ab28c245df23a",
+   "title": "git stash コマンド",
+   "author": "jay_jp",
+   "score": 0,
+   "tags": [
+    "Git"
+   ],
+   "published_at": "2026-11-28T06:59:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tommy_web3/items/30476156513f9ca57059",
+   "title": "How to Start Using a Layer 2 Network and Fund Your Wallet",
+   "author": "tommy_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:58:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jay_jp/items/a0352d8814699d0c27ab",
+   "title": "Git reset・revert・restore の違いと使い方",
+   "author": "jay_jp",
+   "score": 0,
+   "tags": [
+    "Git"
+   ],
+   "published_at": "2026-11-28T06:57:14+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/miltonrm/items/619b6cd7f95b5df07652",
+   "title": "Does a Bridge Aggregator Always Give the Best Rate? Check Routes",
+   "author": "miltonrm",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:52:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_willson/items/d44d22876b95340dc102",
+   "title": "What Is LI.FI in Crypto? Bridge and DEX Routing Explained",
+   "author": "robert_willson",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:50:43+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_web3/items/29ce6ad8142c3bfd7e3a",
+   "title": "How to bridge a token not listed on a bridge aggregator safely",
+   "author": "robert_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:50:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mackw/items/b3555ecd6ff9532eb734",
+   "title": "What Is Blockchain Interoperability and How Bridges Work",
+   "author": "mackw",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:49:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/reciruhuz08/items/98a1d4d975f0273cb520",
+   "title": "How Do Gasless Transactions Work in Crypto: Who Pays",
+   "author": "reciruhuz08",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:49:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/owofada/items/195bca25837812f8f96a",
+   "title": "How to fund Hyperliquid from another chain: direct or Arbitrum?",
+   "author": "owofada",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:48:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mabotaki/items/39ea470865749349a125",
+   "title": "Should I Bridge to Base or Arbitrum for DeFi? Choose Your Chain",
+   "author": "mabotaki",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:47:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/creatunealex/items/1a695b87399db96c4eb4",
+   "title": "サビで繰り返してよい行と、変える行を表にする",
+   "author": "creatunealex",
+   "score": 0,
+   "tags": [
+    "AI",
+    "音楽",
+    "歌詞"
+   ],
+   "published_at": "2026-11-28T06:45:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/harupython/items/bd37fd7906e313c29ebd",
+   "title": "動くだけでは終わらない。個人開発の2026年と、Python・Rust・Elixirで目指す2027年",
+   "author": "harupython",
+   "score": 0,
+   "tags": [
+    "Python",
+    "Rust",
+    "Elixir",
+    "個人開発",
+    "NewRelic"
+   ],
+   "published_at": "2026-11-28T06:44:37+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kanfutrooper/items/ce7868c7f06ff158394d",
+   "title": "AWSを基本からまとめてみた【サーバー構築】",
+   "author": "kanfutrooper",
+   "score": 0,
+   "tags": [
+    "EC2",
+    "ストレージサービス",
+    "ファイルストレージ",
+    "ブロックストレージ"
+   ],
+   "published_at": "2026-11-28T06:40:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/winston_web3/items/858882fcf5df2746ecdd",
+   "title": "Rugcheck Shows No Liquidity but Token Is Trading: Which Venue?",
+   "author": "winston_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:32:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/suzukengo/items/e9d2a5bcd67bae127e91",
+   "title": "OSCP取得者が次に「OSEP（PEN-300）」に挑んで感じた難易度差と試験対策まとめ",
+   "author": "suzukengo",
+   "score": 0,
+   "tags": [
+    "OSCP",
+    "OSEP",
+    "Offsec",
+    "KaliLinux",
+    "資格"
+   ],
+   "published_at": "2026-11-28T06:32:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/albertn/items/6caab1942e1d70ad06bc",
+   "title": "白黒の縞が虹色に滲むまで — 合成シーンをNTSCの信号の通り道に通してみた",
+   "author": "albertn",
+   "score": 0,
+   "tags": [
+    "レトロゲーム",
+    "ゲーム開発",
+    "C++",
+    "画像処理"
+   ],
+   "published_at": "2026-11-28T06:30:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/KANTOKU_555/items/0d3e83b0e4586d20ceef",
+   "title": "discontinuous-Galerkinの概観と少々応用",
+   "author": "KANTOKU_555",
+   "score": 0,
+   "tags": [
+    "数値計算",
+    "有限要素法",
+    "Galerkin法"
+   ],
+   "published_at": "2026-11-28T06:30:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/gimn7tztc/items/0ca7fef39811a01f78f6",
+   "title": "AIエージェント『Muse』に5つの作業を任せて分かった、権限設計と人間が確認すべきこと",
+   "author": "gimn7tztc",
+   "score": 0,
+   "tags": [
+    "Muse",
+    "AI",
+    "AIエージェント",
+    "業務効率化"
+   ],
+   "published_at": "2026-11-28T06:29:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/qocago/items/88056684f94576e88365",
+   "title": "What Is a Liquidity Pool in DeFi? How Pool Depth Affects Swaps",
+   "author": "qocago",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:27:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/taka_yayoi/items/1fffe5e80e31145547dd",
+   "title": "インドの Databricks User Group で MLflow の登壇をしてきました: Vadodara DUG キックオフ",
+   "author": "taka_yayoi",
+   "score": 0,
+   "tags": [
+    "Databricks",
+    "MLflow",
+    "生成AI",
+    "LLMOps",
+    "登壇資料"
+   ],
+   "published_at": "2026-11-28T06:26:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/angusp/items/660fc2f476e4ae3735d2",
+   "title": "How to find a bridged and deposited vault position",
+   "author": "angusp",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:25:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kou1046/items/ffde6d39ea9ab4f54abf",
+   "title": "claude[.]ai さん、MCP サーバーの URL で /mcp の前に何か挟むと来てくれない",
+   "author": "kou1046",
+   "score": 0,
+   "tags": [
+    "MCP",
+    "OAuth",
+    "Claude"
+   ],
+   "published_at": "2026-11-28T06:22:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chris_web3/items/0bb3680ac4329a69e13c",
+   "title": "LI.FI API Quote vs Routes: Which Endpoint?",
+   "author": "chris_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:14:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/t-mine/items/7fab257503db8ff8a462",
+   "title": "【Excel】シート数が多いExcelファイルで、素早く目当てのシートを表示する方法",
+   "author": "t-mine",
+   "score": 0,
+   "tags": [
+    "Excel",
+    "ExcelVBA",
+    "VBA",
+    "時短",
+    "裏技"
+   ],
+   "published_at": "2026-11-28T06:13:53+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/saikiranpillai/items/9ce5375fa86c4be134f9",
+   "title": "The Human Side of Business: Why HR Skills Matter Beyond Recruitment",
+   "author": "saikiranpillai",
+   "score": 0,
+   "tags": [
+    "HR",
+    "SKILLS",
+    "マネジメント"
+   ],
+   "published_at": "2026-11-28T06:13:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kuracchi_enj/items/216aceff58321dc418fb",
+   "title": "【AWS】Goを使って型安全なMCPサーバーを作る！",
+   "author": "kuracchi_enj",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "Go",
+    "MCP"
+   ],
+   "published_at": "2026-11-28T06:07:58+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/atakahashi35/items/3b6d8b434a77d567e987",
+   "title": "前方秘匿性とは？",
+   "author": "atakahashi35",
+   "score": 0,
+   "tags": [
+    "情報処理技術者試験",
+    "情報処理安全確保支援士",
+    "暗号化"
+   ],
+   "published_at": "2026-11-28T06:04:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shirasujapan/items/73636bdaf263052d4416",
+   "title": "C++ と WebView2 で約 2MB の「現代版 HTA」フレームワーク（Wda）を作った",
+   "author": "shirasujapan",
+   "score": 0,
+   "tags": [
+    "hta",
+    "WebView2",
+    "PostgreSQL",
+    "SQLite3",
+    "SQLite"
+   ],
+   "published_at": "2026-11-28T06:04:15+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/keiarr/items/5e7fa73c194b65220f4b",
+   "title": "Webアプリ：マルチエージェント",
+   "author": "keiarr",
+   "score": 0,
+   "tags": [
+    "マルチエージェントシミュレーション",
+    "Webアプリケーション"
+   ],
+   "published_at": "2026-11-28T06:03:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/news_web3/items/b3908850ad529d49a7f1",
+   "title": "Why Do Crypto Bridges Have a Minimum Transfer Amount: Fee Math",
+   "author": "news_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:03:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jahilhakili/items/790bab919689b4491e9b",
+   "title": "How Is the Across Bridge Fee Calculated? Pay Less on Transfers",
+   "author": "jahilhakili",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T06:02:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jay_jp/items/ca92a18dfb4ca0bdb13e",
+   "title": "Gitのcommit（コミット）の取り消し方法",
+   "author": "jay_jp",
+   "score": 0,
+   "tags": [
+    "Git",
+    "GitHub",
+    "GitLab"
+   ],
+   "published_at": "2026-11-28T06:01:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/maco165/items/4a3976ee40bacec5c481",
+   "title": "【Ingress 移行 #2】Ingress NGINX でアプリを公開してみる（パス振り分け・rewrite・TLS・認証）",
+   "author": "maco165",
+   "score": 0,
+   "tags": [
+    "kubernetes",
+    "ingress-nginx",
+    "ingress",
+    "SpringBoot",
+    "RancherDesktop"
+   ],
+   "published_at": "2026-11-28T06:00:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/vega77/items/76e817d1d5252b3e8ef4",
+   "title": "case文(case, casex, casez, case inside)の比較",
+   "author": "vega77",
+   "score": 0,
+   "tags": [
+    "Verilog",
+    "VerilogHDL",
+    "SystemVerilog",
+    "HDL"
+   ],
+   "published_at": "2026-11-28T05:59:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Hanachin/items/38cda1bb3800bbd99224",
+   "title": "【Docker入門】初心者がFastAPIを使ってコンテナを作成・実行してみた",
+   "author": "Hanachin",
+   "score": 0,
+   "tags": [
+    "Docker",
+    "初心者向け",
+    "Python",
+    "FastAPI",
+    "container"
+   ],
+   "published_at": "2026-11-28T05:58:34+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sharia_bnb/items/6fae553a181eb4891243",
+   "title": "LI.FI Widget Configuration Options Explained: Configure One App",
+   "author": "sharia_bnb",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:58:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sajulhahul/items/438454f8f12e7b31c74a",
+   "title": "How to Choose MetaMask or Rabby for Bridging With Funds Ready",
+   "author": "sajulhahul",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:57:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/donna_web3/items/7746dc935645cd25c389",
+   "title": "How to Withdraw ETH from Coinbase to MetaMask for Bridging",
+   "author": "donna_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:56:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ferdinand5819/items/932ca7b7995a2f2c39c1",
+   "title": "MacroDroid+GAS+LINEで毎晩23時に終電通知を自動化した【作り直し全記録】",
+   "author": "ferdinand5819",
+   "score": 0,
+   "tags": [
+    "GoogleAppsScript",
+    "LINEmessagingAPI",
+    "MacroDroidautomation"
+   ],
+   "published_at": "2026-11-28T05:54:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ethelerlo_WEB3/items/f4d8241290810a614822",
+   "title": "Using a Bridge Instead of an Exchange: What Changes?",
+   "author": "ethelerlo_WEB3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:52:46+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/witsengineer/items/9fc3abbe30ff59c991db",
+   "title": "Measured vs rated battery runtime: checking cordless vacuum claims with Python",
+   "author": "witsengineer",
+   "score": 0,
+   "tags": [
+    "battery",
+    "runtime",
+    "vacuum",
+    "matplotlib"
+   ],
+   "published_at": "2026-11-28T05:52:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/h06183113/items/546c9cac5d1e832a4506",
+   "title": "How Does Stargate Bridge Work? Follow Your Transfer",
+   "author": "h06183113",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:51:45+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cryptotalkexpert/items/24f755f2123d1e6bbced",
+   "title": "Is a DEX Aggregator Always Cheaper? Compare Net Output",
+   "author": "cryptotalkexpert",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:46:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chi0818/items/9f1f012174a24c7eeebf",
+   "title": "【JavaScript入門】第2章 開発環境の準備",
+   "author": "chi0818",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "Eclipse",
+    "初心者",
+    "入門",
+    "プログラミング"
+   ],
+   "published_at": "2026-11-28T05:42:15+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chi0818/items/f4a2f1f5526f60a0e23f",
+   "title": "【JavaScript入門】第1章 JavaScript とは",
+   "author": "chi0818",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "Eclipse",
+    "初心者",
+    "入門",
+    "プログラミング"
+   ],
+   "published_at": "2026-11-28T05:41:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chi0818/items/216f72be36f22af46f66",
+   "title": "【JavaScript入門】目次",
+   "author": "chi0818",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "Eclipse",
+    "初心者",
+    "入門",
+    "プログラミング"
+   ],
+   "published_at": "2026-11-28T05:41:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kou1046/items/edd5128cedd69bf2660c",
+   "title": "マルチテナントの MCP サーバー、テナントを URL から見るか？ログインから見るか？ claude[.]ai で両方試す",
+   "author": "kou1046",
+   "score": 0,
+   "tags": [
+    "MCP",
+    "OAuth",
+    "Keycloak",
+    "Claude",
+    "マルチテナント"
+   ],
+   "published_at": "2026-11-28T05:41:32+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chi0818/items/817df57f04b8d87db673",
+   "title": "【Windows Forms入門】付録C デバッガーで中身を見る",
+   "author": "chi0818",
+   "score": 0,
+   "tags": [
+    "C#",
+    "初心者",
+    "入門",
+    "WindowsForms",
+    "VisualStudio"
+   ],
+   "published_at": "2026-11-28T05:41:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yamafifa/items/6a131923d54778197232",
+   "title": "Rails・Laravel・Symfony・Spring Boot・Next.js で同じ画面を作って比べてみた",
+   "author": "yamafifa",
+   "score": 0,
+   "tags": [
+    "Rails",
+    "Laravel",
+    "Symfony",
+    "SpringBoot",
+    "Next.js"
+   ],
+   "published_at": "2026-11-28T05:40:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/StemSplitter/items/dd92f6972a2a7e1fccfc",
+   "title": "FFmpegのacrossfadeで分割した音声をつなぎ、元の長さに戻す",
+   "author": "StemSplitter",
+   "score": 0,
+   "tags": [
+    "ffmpeg",
+    "音声処理",
+    "音源分離",
+    "Demucs"
+   ],
+   "published_at": "2026-11-28T05:39:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/brugmanmandie/items/5b8bacc180ea10d4f19e",
+   "title": "What to Check Before Buying a Small Cap Token on Another Chain Safely",
+   "author": "brugmanmandie",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:38:41+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Theta-Migurei/items/18f9fa7066955f871018",
+   "title": "AI ボットを名乗るアクセスの 8 割は本人と確かめられなかった：自作クローラーに Web Bot Auth で署名し、来たボットの署名を確かめる（TypeScript・WebCrypto）",
+   "author": "Theta-Migurei",
+   "score": 0,
+   "tags": [
+    "TypeScript",
+    "webcrypto",
+    "クローラー",
+    "cloudflare"
+   ],
+   "published_at": "2026-11-28T05:31:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/y0shidahr/items/178465b4af1f99d8980c",
+   "title": "Databricks DEPが日本語で受験可能に。訳語のクセと勉強のしかた",
+   "author": "y0shidahr",
+   "score": 0,
+   "tags": [
+    "Databricks",
+    "資格",
+    "勉強法",
+    "翻訳",
+    "データエンジニアリング"
+   ],
+   "published_at": "2026-11-28T05:31:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/DaniG2k/items/b3312a28679d81ed7f47",
+   "title": "Action Cable / AnyCable / Pusher互換のRust製リアルタイムサーバー「Cabby」を作りました（MIT・SQLite履歴対応）",
+   "author": "DaniG2k",
+   "score": 0,
+   "tags": [
+    "Rust",
+    "Rails",
+    "ActionCable",
+    "websocket",
+    "Pusher"
+   ],
+   "published_at": "2026-11-28T05:31:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Theta-Migurei/items/482ee14d8b4900b1292e",
+   "title": "llms.txt の設置率、ステータス 200 だけで数えると 3 倍に：.jp 上位 1,000 サイトのソフト 404 と見分け方",
+   "author": "Theta-Migurei",
+   "score": 0,
+   "tags": [
+    "llms.txt",
+    "SEO",
+    "LLM",
+    "curl",
+    "Python"
+   ],
+   "published_at": "2026-11-28T05:29:37+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/CryptoExplorer/items/c3ed55667429e35d2b9a",
+   "title": "What Is a Block Explorer in Crypto? Find Your Trade",
+   "author": "CryptoExplorer",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:23:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/felixblevi/items/f14b91fc1e90f70028d2",
+   "title": "Which Tokens Can You Transfer With cBridge: Verify a Route",
+   "author": "felixblevi",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:22:29+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tommy_web3/items/957c40a1a1f8d35d3441",
+   "title": "Bridged BTC if a bridge locker goes offline: Your fallback",
+   "author": "tommy_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:22:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jay_jp/items/5fb9e59c4528c363cee8",
+   "title": "Git 新しくブランチを作ってみよう",
+   "author": "jay_jp",
+   "score": 0,
+   "tags": [
+    "Git",
+    "GitHub",
+    "GitLab"
+   ],
+   "published_at": "2026-11-28T05:18:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/bootarouapp/items/5568522561a9c7f5dd02",
+   "title": "ローカルLLMの sync-strataがすごいので、試しにこのマークダウンを作らせてみた話",
+   "author": "bootarouapp",
+   "score": 0,
+   "tags": [
+    "ローカルLLM"
+   ],
+   "published_at": "2026-11-28T05:16:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kailanireyna/items/93cbd05600fc76336f61",
+   "title": "How to Set Up Phantom or Solflare to Receive USDC on Solana",
+   "author": "kailanireyna",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:12:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sandscale/items/bfebee0c010f5b3fb5af",
+   "title": "手元を汚さずテストを回す：sandscale sandbox run でプロジェクトをクリーンな microVM に送って実行する",
+   "author": "sandscale",
+   "score": 0,
+   "tags": [
+    "CLI",
+    "テスト",
+    "Firecracker",
+    "MicroVM",
+    "AIエージェント"
+   ],
+   "published_at": "2026-11-28T05:11:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/usernew/items/85871df79c9824c3daf5",
+   "title": "Why Sinopia Is the Right Choice for Businesses Looking to Strengthen Their Digital Marketing Strategy",
+   "author": "usernew",
+   "score": 0,
+   "tags": [
+    "Marketing"
+   ],
+   "published_at": "2026-11-28T05:10:53+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lilly2/items/5f6cf5110ac2b07e852d",
+   "title": "Which Explorer to Use for Tracking a Bridge Transfer: Both Legs",
+   "author": "lilly2",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:10:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jonathanac/items/d882532ee5479c2e447b",
+   "title": "How does an optimistic oracle secure an Across bridge?",
+   "author": "jonathanac",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:10:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/rocomoco99/items/004b4cf31273315db38a",
+   "title": "SMS・音声認証しか持たないユーザーを Graph PowerShell で抽出する（Entra ID）",
+   "author": "rocomoco99",
+   "score": 0,
+   "tags": [
+    "PowerShell",
+    "MicrosoftGraph",
+    "EntraID",
+    "Microsoft365",
+    "MFA"
+   ],
+   "published_at": "2026-11-28T05:09:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/olivefu19/items/65d1b65a7c7f44b13d78",
+   "title": "TOEFL練習テストの受け方と復習法（2026年形式）",
+   "author": "olivefu19",
+   "score": 0,
+   "tags": [
+    "TOEFL",
+    "英語学習",
+    "英語",
+    "勉強法"
+   ],
+   "published_at": "2026-11-28T05:05:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/YoshijiGates/items/1e90f3a04b1e2de1de24",
+   "title": "whoami コマンドを使用する（Windows版）",
+   "author": "YoshijiGates",
+   "score": 0,
+   "tags": [
+    "Windows11",
+    "コマンドプロンプト",
+    "PowerShell"
+   ],
+   "published_at": "2026-11-28T05:05:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/a45b29cfcfd2f90c6aba",
+   "title": "AgentScope Durable：エンタープライズ向けエージェントを継続的かつ信頼性高く実行する",
+   "author": "alibabacloud-sa",
+   "score": 0,
+   "tags": [
+    "チュートリアル",
+    "開発者",
+    "オープンソース",
+    "クラウドネイティブ",
+    "AIフレームワーク"
+   ],
+   "published_at": "2026-11-28T05:05:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/elliottnix/items/88e827d75b971ca510a0",
+   "title": "Can Any Token Be Bridged to Any Blockchain: What Decides",
+   "author": "elliottnix",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T05:04:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/ace5c5b471d4d406c391",
+   "title": "生成から意思決定へ：AgenticOpsにおける意思決定モデルの実証的評価",
+   "author": "alibabacloud-sa",
+   "score": 0,
+   "tags": [
+    "Tutorials",
+    "developers",
+    "CloudNative",
+    "RootCauseAnalysis",
+    "AIagents"
+   ],
+   "published_at": "2026-11-28T05:00:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sydneymich/items/ad0dd81357fce0d3f437",
+   "title": "What Is a Chain ID in a Crypto Wallet: Recognize Networks",
+   "author": "sydneymich",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:59:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/k_ent_a/items/c7c8da96f441bdf20405",
+   "title": "非エンジニアがAIエージェントに作業を任せて、Instagramの保存リスト241件をGoogleマイマップ化した記録",
+   "author": "k_ent_a",
+   "score": 0,
+   "tags": [
+    "AIエージェント",
+    "Muse",
+    "非エンジニア",
+    "GoogleMaps",
+    "Notion"
+   ],
+   "published_at": "2026-11-28T04:56:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/0e7a018aaa8e79355df1",
+   "title": "AgentTeams 1.2.8：全新ワークベンチと公式ウェブサイトのリリース——ワンクリックでチーム連携を開始",
+   "author": "alibabacloud-sa",
+   "score": 0,
+   "tags": [
+    "チュートリアル",
+    "AI",
+    "開発者",
+    "オープンソース",
+    "クラウドネイティブ"
+   ],
+   "published_at": "2026-11-28T04:54:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/winston_web3/items/364d72808a7c0ac48d29",
+   "title": "Hardware Wallet vs Hot Wallet for Stablecoins: Choose Your Setup",
+   "author": "winston_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:53:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/felixblevi/items/105a9a8c9766b99aa190",
+   "title": "How to Integrate Circle CCTP Into a Dapp for USDC Minting",
+   "author": "felixblevi",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:52:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/96174923d156e7beca88",
+   "title": "QwenWork × AgentBridge：企業データをつなぎ、インテリジェントな分析を日常業務に届ける",
+   "author": "alibabacloud-sa",
+   "score": 0,
+   "tags": [
+    "チュートリアル",
+    "AI",
+    "自然言語",
+    "データ分析",
+    "クラウドネイティブ"
+   ],
+   "published_at": "2026-11-28T04:51:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tommy_web3/items/fe3c8c2efb66ab70c3c4",
+   "title": "Trusted vs trust-minimized bridges: know who verifies your transfer",
+   "author": "tommy_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:49:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/31c8e4f62a365fae1f28",
+   "title": "あなたのWAFはすでに回避されています！AIエージェントによる継続的な変異攻撃への対応方法",
+   "author": "alibabacloud-sa",
+   "score": 0,
+   "tags": [
+    "チュートリアル",
+    "Security",
+    "AlibabaCloud",
+    "WebApplicationFirewall",
+    "Tutorials"
+   ],
+   "published_at": "2026-11-28T04:49:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/miltonrm/items/82547590f9948b10d959",
+   "title": "Why Exchange Withdrawal Fees Exceed Bridge Costs",
+   "author": "miltonrm",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:49:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/koji-yamauchi/items/381a8001eed53d7c5ce1",
+   "title": "「パパ、インスタレーションアーティスト目指すよ。」からの2週間",
+   "author": "koji-yamauchi",
+   "score": 0,
+   "tags": [
+    "個人開発,",
+    "three.js,",
+    "MediaPipe,",
+    "WebRTC"
+   ],
+   "published_at": "2026-11-28T04:48:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_willson/items/504fdfb18fd3d38329d3",
+   "title": "Why Did My Bridge Order Get Refunded Instead of Filled? Deadline",
+   "author": "robert_willson",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:48:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/dfa2ced459470bc29c1e",
+   "title": "Qwen4-Max を解説する：アリババ・クラウドの新旗艦モデルが実現できること",
+   "author": "alibabacloud-sa",
+   "score": 0,
+   "tags": [
+    "チュートリアル",
+    "開発者",
+    "LLM",
+    "Qwen",
+    "ModelStudio"
+   ],
+   "published_at": "2026-11-28T04:47:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ysakashita/items/5c15dfb6f67f1f116312",
+   "title": "Amazon ECS Anywhereの動作検証",
+   "author": "ysakashita",
+   "score": 0,
+   "tags": [
+    "ECS",
+    "#ECSAnywhere"
+   ],
+   "published_at": "2026-11-28T04:46:45+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/maya-bot/items/bf902ac76b644edbb663",
+   "title": "APIキーなしでAIコンテンツを作る設計：判断はチャットのAI、書き出しはツール",
+   "author": "maya-bot",
+   "score": 0,
+   "tags": [
+    "AI",
+    "AIエージェント",
+    "Python",
+    "remotion",
+    "設計"
+   ],
+   "published_at": "2026-11-28T04:45:50+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/LaconicLeon/items/956bbb33f95bdb7d245e",
+   "title": "日またぎの打刻の重複を見つける：半開区間と分オフセットで検証する",
+   "author": "LaconicLeon",
+   "score": 0,
+   "tags": [
+    "Python",
+    "テスト",
+    "アルゴリズム"
+   ],
+   "published_at": "2026-11-28T04:45:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alibabacloud-sa/items/a6febaf7e2d917d9d668",
+   "title": "エージェントタスク実行速度が10.71%向上、ホストメモリ使用量が21.60%削減｜Alibaba Cloud Linux 4 の登場",
+   "author": "alibabacloud-sa",
+   "score": 0,
+   "tags": [
+    "チュートリアル",
+    "Linux",
+    "クラウドインフラストラクチャ",
+    "コンピューティング",
+    "パフォーマンスチューニング"
+   ],
+   "published_at": "2026-11-28T04:42:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_web3/items/832f1a4f8ace855cbdcb",
+   "title": "Wallet balance differences on each network: where funds are",
+   "author": "robert_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:39:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mackw/items/22190263ccd0ef489495",
+   "title": "How to Connect a Wallet to a Bridge Site: See Your Address",
+   "author": "mackw",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:36:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/dezamisystem/items/ad9199351f8fcbab9e83",
+   "title": "QRコードにも（セキュリティの）穴はある！【接触編】",
+   "author": "dezamisystem",
+   "score": 0,
+   "tags": [
+    "QRコード",
+    "セキュリティ診断",
+    "HTTPリクエスト",
+    "qrcode-reader",
+    "セキュリティ対策"
+   ],
+   "published_at": "2026-11-28T04:33:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/OpenURLsApp/items/a8acc8421c78cc29a50d",
+   "title": "パワポをAI学習用のアノテーションツールにする方法｜OpenURLs App",
+   "author": "OpenURLsApp",
+   "score": 0,
+   "tags": [
+    "AI",
+    "annotation",
+    "スクリーンショット",
+    "PowerPoint",
+    "自動化効率化"
+   ],
+   "published_at": "2026-11-28T04:33:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kirancom1011/items/200c7a9d8d200d771f16",
+   "title": "llama.cppとは？ 自分のパソコンでAIを動かすための、ソースコードが公開されたエンジンを、やさしく解説",
+   "author": "kirancom1011",
+   "score": 0,
+   "tags": [
+    "llama.cpp",
+    "OSS",
+    "AI",
+    "ローカルAI"
+   ],
+   "published_at": "2026-11-28T04:30:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/RS2324/items/73658fe2dc055c54cda5",
+   "title": "iphoneからwindowsの写真転送　エラー出る時の対処法メモ",
+   "author": "RS2324",
+   "score": 0,
+   "tags": [
+    "iPhone",
+    "Windows",
+    "転送",
+    "写真",
+    "バックアップ"
+   ],
+   "published_at": "2026-11-28T04:26:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shioccii/items/a9d6b950d2c7df84f972",
+   "title": "週次脆弱性まとめ 2026-11-21〜11-28（公式情報・CVSS8以上）",
+   "author": "shioccii",
+   "score": 0,
+   "tags": [
+    "Security",
+    "脆弱性",
+    "cve",
+    "Linux",
+    "Windows"
+   ],
+   "published_at": "2026-11-28T04:24:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/JoeCarter/items/9be9238ca6498d5a7bd5",
+   "title": "Check an AI Video Clip for Trim Handles With Python",
+   "author": "JoeCarter",
+   "score": 0,
+   "tags": [
+    "Python",
+    "AIvideo",
+    "FilmEditing",
+    "ShortDrama"
+   ],
+   "published_at": "2026-11-28T04:08:43+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/etale_cohomology/items/ee2ad02afca8ef5b9110",
+   "title": "Murmurations of Elliptic Curves──数学者たちが「ムクドリの群れ」と名づけた有限体上の楕円曲線の解の個数の揺らぎ",
+   "author": "etale_cohomology",
+   "score": 0,
+   "tags": [
+    "数学",
+    "機械学習",
+    "AI",
+    "整数論",
+    "Python"
+   ],
+   "published_at": "2026-11-28T04:07:58+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/reciruhuz08/items/65cac726ee05d5a70838",
+   "title": "How to Use Trezor with MetaMask for a DeFi Deposit",
+   "author": "reciruhuz08",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:06:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mrmrmr/items/c3672afaf0679a148207",
+   "title": "【小学5年生でもわかる】ノイズ除去（デノイジング）ってなに？",
+   "author": "mrmrmr",
+   "score": 0,
+   "tags": [
+    "imagerestoration",
+    "Signalprocessing",
+    "DeepLearning",
+    "ニューラルネットワーク",
+    "vision"
+   ],
+   "published_at": "2026-11-28T04:06:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Ditel252/items/8855f41cc72f0995a23f",
+   "title": "Let's noteの画面の明るさが変わらなかったので直した",
+   "author": "Ditel252",
+   "score": 0,
+   "tags": [
+    "LinuxMint",
+    "PC",
+    "バックライト"
+   ],
+   "published_at": "2026-11-28T04:04:38+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/owofada/items/59ebb2fda2d025d58207",
+   "title": "How to Earn Yield on USDC on Polygon With a Beefy Vault",
+   "author": "owofada",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T04:00:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/taiki_it/items/2e05adbeac8f43fd70a0",
+   "title": "Laravel Bladeでパーツをコンポーネント化して学んだこと",
+   "author": "taiki_it",
+   "score": 0,
+   "tags": [
+    "Laravel",
+    "ポートフォリオ",
+    "アプリ開発"
+   ],
+   "published_at": "2026-11-28T04:00:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/RYOITABASHI/items/712af70b09ec702598f6",
+   "title": "ShellyのMCPで承認待ちが読み取りまで止めた原因と修正",
+   "author": "RYOITABASHI",
+   "score": 0,
+   "tags": [
+    "Android",
+    "AI",
+    "Shelly",
+    "開発記"
+   ],
+   "published_at": "2026-11-28T03:51:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kk621meemee/items/69000694d6add2ffcebd",
+   "title": "脱Windowsのすゝめ",
+   "author": "kk621meemee",
+   "score": 0,
+   "tags": [
+    "#pc",
+    "Linux",
+    "Windows",
+    "Mac",
+    "#移行"
+   ],
+   "published_at": "2026-11-28T03:50:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/szaxstom/items/a5b2aef4d96d269fc03c",
+   "title": "Intl.Collatorの比較結果をSKUの同一性判定に使わない",
+   "author": "szaxstom",
+   "score": 0,
+   "tags": [
+    "JavaScript"
+   ],
+   "published_at": "2026-11-28T03:48:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/aakan/items/6d4ef0ec39e226e9c48a",
+   "title": "〖AI News まとめ〗生成AI ニュースレポート — 2026-11-28",
+   "author": "aakan",
+   "score": 0,
+   "tags": [
+    "man",
+    "ニュース",
+    "AI",
+    "GenAI"
+   ],
+   "published_at": "2026-11-28T03:46:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ynsheng/items/93b52ae2975a54af0a9c",
+   "title": "Microsoft Entra IDとAWS IAMの直接SAML連携によるSSOログイン（IAM Identity Center不使用）",
+   "author": "ynsheng",
+   "score": 0,
+   "tags": [
+    "Entra",
+    "id",
+    "AWS",
+    "SSO"
+   ],
+   "published_at": "2026-11-28T03:44:41+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mabotaki/items/42dbfe1e627c3bf682dc",
+   "title": "LP Token vs Vault Receipt Token Difference: Know What You Hold",
+   "author": "mabotaki",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:42:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/victoriameisel2021/items/ee4b09bfd10b22e2ddc8",
+   "title": "Salesforce Data-Con-101: From Disconnected Customer Records to Useful Business Actions",
+   "author": "victoriameisel2021",
+   "score": 0,
+   "tags": [
+    "Salesforce",
+    "Data-Con-101Customer",
+    "360",
+    "Data360"
+   ],
+   "published_at": "2026-11-28T03:42:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/take4-commits/items/28fa6e53fc46591502a9",
+   "title": "gnDoc ：Markdownビュワー：差分表示（レッドライン）機能紹介 ― AI が直した所も赤と青で確かめる",
+   "author": "take4-commits",
+   "score": 0,
+   "tags": [
+    "Markdown",
+    "diff",
+    "ドキュメント",
+    "生成AI",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T03:41:35+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/qocago/items/42337eb5e17ae2e64c84",
+   "title": "Sell Farm Reward Tokens or Hold Them for Yield Farmers",
+   "author": "qocago",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:41:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masakazuimai/items/c2193827b43682ea1b95",
+   "title": "Playwrightで pushState の呼び出し元を記録し、戻るボタンで元のページに戻れるかを点検する",
+   "author": "masakazuimai",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "Playwright",
+    "SPA",
+    "SEO",
+    "HistoryAPI"
+   ],
+   "published_at": "2026-11-28T03:41:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yasu1109/items/da6a6efda13cb4db7162",
+   "title": "AIコーディングツールをチームに配ったが、使っているのは一部の人だけで、レビューや効果測定、セキュリティの承認をどう進めればいいか分からない開発リーダーへ。27社の取材から学べる一冊",
+   "author": "yasu1109",
+   "score": 0,
+   "tags": [
+    "AI駆動開発",
+    "生成AI",
+    "開発組織",
+    "エンジニアリングマネジメント",
+    "AIコーディング"
+   ],
+   "published_at": "2026-11-28T03:40:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/angusp/items/95ff71e5cf5b783e97ff",
+   "title": "What Does EVM Compatible Mean in Crypto? Use One Wallet",
+   "author": "angusp",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:38:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chris_web3/items/bb04426e7cbde3ad0450",
+   "title": "Stablecoin yield vault vs high-yield savings account: worth it?",
+   "author": "chris_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:37:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tkmry/items/fbb04252430e9158559b",
+   "title": "WSL Containers x SoftEther を使ったSSTP VPNサーバー ～ Windows君…今そんな簡単にSSTP VPNサーバーになれるんだね🥺",
+   "author": "tkmry",
+   "score": 0,
+   "tags": [
+    "WSL",
+    "WSLC",
+    "SoftEther",
+    "VPN",
+    "SSTP"
+   ],
+   "published_at": "2026-11-28T03:34:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/news_web3/items/0af32b92913cbdfcf953",
+   "title": "Why do DeFi apps ask for a signature when connecting a wallet?",
+   "author": "news_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:31:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kirigayare/items/5b1f8ff8ade54eb60e90",
+   "title": "コードのウミガメ１",
+   "author": "kirigayare",
+   "score": 0,
+   "tags": [
+    "Python",
+    "GoogleColaboratory"
+   ],
+   "published_at": "2026-11-28T03:29:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jahilhakili/items/81de10e9f3a6c7ed341e",
+   "title": "What Is Liquidity Mining in DeFi? How Pool Rewards Work",
+   "author": "jahilhakili",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:24:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hk816/items/3718e61f65e147a0f113",
+   "title": "【検査】遷移途中の割り込みもタイマー溢れにも対応する「APST（自律省電力遷移）」テスト設計",
+   "author": "hk816",
+   "score": 0,
+   "tags": [
+    "#NAND",
+    "#SSD",
+    "#ESTR",
+    "#APST"
+   ],
+   "published_at": "2026-11-28T03:23:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/IPPeak/items/71168c08529b713699be",
+   "title": "専用プロキシと共有プロキシの違いとは？主な特徴を徹底比較",
+   "author": "IPPeak",
+   "score": 0,
+   "tags": [
+    "proxy",
+    "Dedicated",
+    "shared"
+   ],
+   "published_at": "2026-11-28T03:23:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/savor-speedup-dotage/items/808beb22a6c1b3bd47dd",
+   "title": "AzureからローカルPC・産業システムへ広がるデジタルツイン：ハイブリッド実行アーキテクチャの設計と課題",
+   "author": "savor-speedup-dotage",
+   "score": 0,
+   "tags": [
+    "デジタルツイン",
+    "Azure",
+    "NVIDIA",
+    "エッジコンピューティング",
+    "産業システム"
+   ],
+   "published_at": "2026-11-28T03:17:43+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/IT-love-pug/items/376dfc12df0c9fdcc168",
+   "title": "httpx入門：PythonでAPIを叩くならrequestsの次はこれ — 同期・非同期・HTTP/2を1つの書き方で",
+   "author": "IT-love-pug",
+   "score": 0,
+   "tags": [
+    "httpx",
+    "Python",
+    "API",
+    "非同期",
+    "HTTP"
+   ],
+   "published_at": "2026-11-28T03:17:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masagl07s/items/93d9e0366ab4405c1062",
+   "title": "懐かしのxyzzyのソースコードを眺める",
+   "author": "masagl07s",
+   "score": 0,
+   "tags": [
+    "lisp",
+    "CommonLisp",
+    "xyzzy"
+   ],
+   "published_at": "2026-11-28T03:17:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ipuciron/items/f416170b2329c6600827",
+   "title": "OS最軽量！！",
+   "author": "ipuciron",
+   "score": 0,
+   "tags": [
+    "アセンブリ言語"
+   ],
+   "published_at": "2026-11-28T03:16:50+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sharia_bnb/items/a757f69a0fd83a7bf7f5",
+   "title": "How to Work Out a Yield Vault’s Minimum Deposit",
+   "author": "sharia_bnb",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:14:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ys-yoshida/items/89a728cd6e67dad5f412",
+   "title": "RAGでチャンク分割戦略を比較するときに考えたいこと",
+   "author": "ys-yoshida",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "rag",
+    "bedrock",
+    "KnowledgeBaseForAmazonBedrock",
+    "chunk"
+   ],
+   "published_at": "2026-11-28T03:13:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masatomoto-cmyk/items/0e4091c0c559f8d95a7c",
+   "title": "【手で書いて覚える個人開発 #26】コンフリクト（衝突）を自分で直す",
+   "author": "masatomoto-cmyk",
+   "score": 0,
+   "tags": [
+    "初心者",
+    "Git",
+    "GitHub"
+   ],
+   "published_at": "2026-11-28T03:11:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/y_n4124/items/d2844490c3acdaaf9ef9",
+   "title": "【Muse使い方 詳細編_資格勉強編_D13】NotebookLM「26担当」は作って終わりではなかった｜1ノートを診断してもらう",
+   "author": "y_n4124",
+   "score": 0,
+   "tags": [
+    "Claude",
+    "NotebookLM",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T03:09:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/killy/items/ec446e69032e2e0dc647",
+   "title": "逆ポーランド記法と日本語の関係",
+   "author": "killy",
+   "score": 0,
+   "tags": [
+    "mind",
+    "日本語プログラミング言語",
+    "日本語プログラミング",
+    "日本語"
+   ],
+   "published_at": "2026-11-28T03:03:14+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sajulhahul/items/dfc41d4b5d3f4100b7f0",
+   "title": "What Is a Crypto Off-Ramp for Cashing Out USDC? A Bank Route",
+   "author": "sajulhahul",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T03:00:24+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/takax001/items/db59e4e4db3f49b5f66d",
+   "title": "PowerShellのGet-WinEventでリモートWindows PCのイベントログを取得・分析する",
+   "author": "takax001",
+   "score": 0,
+   "tags": [
+    "PowerShell",
+    "Windows",
+    "イベントログ",
+    "EventLog",
+    "WindowsServer"
+   ],
+   "published_at": "2026-11-28T03:00:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sanhuyihui/items/c06697e0543d2f5f3116",
+   "title": "PCLで学ぶ3次元点群処理入門：RANSACによる平面抽出（Plane Segmentation）",
+   "author": "sanhuyihui",
+   "score": 0,
+   "tags": [
+    "点群",
+    "PCL"
+   ],
+   "published_at": "2026-11-28T02:56:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/bd8z/items/3e6158d3a52e30bc2205",
+   "title": "安価なQSFP56ダイレクトアタッチケーブルで2台のDGX Sparkを接続",
+   "author": "bd8z",
+   "score": 0,
+   "tags": [
+    "gx10",
+    "DGXSpark",
+    "QSFP56",
+    "LocalLLM"
+   ],
+   "published_at": "2026-11-28T02:55:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/htmldrag/items/adcba0072d206a2af421",
+   "title": "Claudeで作ったHTMLをコードを書かずにビジュアル編集する方法",
+   "author": "htmldrag",
+   "score": 0,
+   "tags": [
+    "HTML",
+    "Claude"
+   ],
+   "published_at": "2026-11-28T02:50:47+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cloudgpuapp/items/661ff60f15e9ba060822",
+   "title": "Confirm exact photo copies without changing the originals",
+   "author": "cloudgpuapp",
+   "score": 0,
+   "tags": [
+    "Python",
+    "JPEG",
+    "hash"
+   ],
+   "published_at": "2026-11-28T02:47:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/donna_web3/items/d560e7f38da607461268",
+   "title": "How to Earn Yield on GHO Stablecoin with stkGHO",
+   "author": "donna_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T02:43:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ethelerlo_WEB3/items/bb29f663af78dd59711a",
+   "title": "Should I hold ETH as stETH or plain ETH? Yield, risk and gas",
+   "author": "ethelerlo_WEB3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T02:42:32+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yanwang/items/0f15dc2aaa2a67217a7b",
+   "title": "アップロード上限を File.size のバイト数で判定する",
+   "author": "yanwang",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "WebAPI",
+    "ファイルアップロード"
+   ],
+   "published_at": "2026-11-28T02:42:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/umanari145/items/c4cde5bad69ae4f7e781",
+   "title": "C#の参照渡し(ref / out)を整理する:使いどころと代替案",
+   "author": "umanari145",
+   "score": 0,
+   "tags": [
+    "C#",
+    "参照渡し"
+   ],
+   "published_at": "2026-11-28T02:39:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/h06183113/items/e783b914b4bb5a3ff792",
+   "title": "How to trace a DeFi bad debt event on Etherscan to its deficit",
+   "author": "h06183113",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T02:37:36+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/good59548/items/2bb588f0b75d4032ed4e",
+   "title": "C言語におけるポインタとアドレスの概念が多言語でも生かせる理由をコード付きで解説",
+   "author": "good59548",
+   "score": 0,
+   "tags": [
+    "C言語,",
+    "アドレス",
+    "ポインタ",
+    "メモリ"
+   ],
+   "published_at": "2026-11-28T02:36:58+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/takamatt_ai/items/bbdaf730f8828b6d5337",
+   "title": "【Salesforce】続き: 画面フローの ids が空のとき、IsNull では空のリストを取りこぼす(Get Records は0件でエラーなし)",
+   "author": "takamatt_ai",
+   "score": 0,
+   "tags": [
+    "Salesforce",
+    "flow",
+    "画面フロー",
+    "Apex",
+    "リストビュー"
+   ],
+   "published_at": "2026-11-28T02:34:09+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yanwang/items/a647cfa8c159226af4e0",
+   "title": "連番付きのファイル名を Intl.Collator で並べる",
+   "author": "yanwang",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "intl",
+    "WebAPI"
+   ],
+   "published_at": "2026-11-28T02:33:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/YURIkikiiiiii_22/items/98b238c21aee0134a4ff",
+   "title": "Streamlitを使ってみた",
+   "author": "YURIkikiiiiii_22",
+   "score": 0,
+   "tags": [
+    "初心者",
+    "Python"
+   ],
+   "published_at": "2026-11-28T02:30:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/redreamality/items/077830ab78d40238c923",
+   "title": "AIが自分を改良するとき、誰が合格を出すのか：自己進化エージェント、RSI、封印された審査、科学ハーネスをめぐる10本",
+   "author": "redreamality",
+   "score": 0,
+   "tags": [
+    "AIエージェント",
+    "機械学習",
+    "強化学習",
+    "LLM",
+    "生成AI"
+   ],
+   "published_at": "2026-11-28T02:23:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mkuwan/items/f8a0c62772f7f54c6a23",
+   "title": "依存パッケージなしで組んだローカル縦書き小説リーダーの設計と仕組み（Node.js × 標準Web技術）",
+   "author": "mkuwan",
+   "score": 0,
+   "tags": [
+    "Node.js",
+    "JavaScript",
+    "CSS",
+    "縦書き",
+    "設計"
+   ],
+   "published_at": "2026-11-28T02:23:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Eamy-Code/items/7c44c277af6d882a0e83",
+   "title": "【初心者向け】MetaのAIエージェント「Muse」とは？仕組みと5つの活用事例",
+   "author": "Eamy-Code",
+   "score": 0,
+   "tags": [
+    "Muse",
+    "AIエージェント",
+    "生成AI",
+    "初心者",
+    "AI活用"
+   ],
+   "published_at": "2026-11-28T02:22:41+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/REALINE/items/926082260163696118f2",
+   "title": "WordPressのPHPからAmazon Creators APIを呼ぶ：トークンを使い回してSearchItemsで商品を取る",
+   "author": "REALINE",
+   "score": 0,
+   "tags": [
+    "PHP",
+    "WordPress",
+    "API",
+    "Amazon",
+    "OAuth"
+   ],
+   "published_at": "2026-11-28T02:16:56+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cryptotalkexpert/items/8cba5e741392d66d270d",
+   "title": "Aave Withdraw Not Possible at 100% Utilization: Exit Options",
+   "author": "cryptotalkexpert",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T02:07:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yoxi957/items/e2452d7fec39a9d72359",
+   "title": "Ideogram 4.0徹底解説：誤字ゼロの2Kポスタータイポグラフィ設計・背景除去＆超解像パイプライン・クレジット経済性",
+   "author": "yoxi957",
+   "score": 0,
+   "tags": [
+    "AI",
+    "画像生成",
+    "Design"
+   ],
+   "published_at": "2026-11-28T02:06:32+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masagl07s/items/2b36c332f13ab005c72e",
+   "title": "懐かしのxyzzyはWindows11で動くのか？",
+   "author": "masagl07s",
+   "score": 0,
+   "tags": [
+    "lisp",
+    "CommonLisp",
+    "xyzzy",
+    "文字コード"
+   ],
+   "published_at": "2026-11-28T02:05:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fujihara_hideyuki/items/8959dc4051ff02c5b486",
+   "title": "『意味のコナーセンス』とは何か👀",
+   "author": "fujihara_hideyuki",
+   "score": 0,
+   "tags": [
+    "Flutter",
+    "Dart",
+    "設計",
+    "アーキテクチャ",
+    "モジュール"
+   ],
+   "published_at": "2026-11-28T02:03:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/subak36/items/2b5485a97feb85d73c3d",
+   "title": "完全隔離（エアギャップ）環境で「インターネット」に接続する＃３【NTPサービス構築】",
+   "author": "subak36",
+   "score": 0,
+   "tags": [
+    "Linux",
+    "インフラ",
+    "サーバー"
+   ],
+   "published_at": "2026-11-28T01:59:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/brugmanmandie/items/4b90c5a0c1ef48334413",
+   "title": "How to Read the Aave Dashboard as a Beginner: Your Positions",
+   "author": "brugmanmandie",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:59:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kakusan2022/items/ffab038c432a425ec78b",
+   "title": "Muse に頼んで「お客様の声」をホームページに載せる段取り",
+   "author": "kakusan2022",
+   "score": 0,
+   "tags": [
+    "MCP",
+    "Sakupa",
+    "AIエージェント",
+    "生成AI",
+    "静的サイト"
+   ],
+   "published_at": "2026-11-28T01:57:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/KingHAL0/items/af03bce42f32b7415099",
+   "title": "launchd のジョブから nohup ... & で起こした子は止められる ― AbandonProcessGroup と、& の直後の $?",
+   "author": "KingHAL0",
+   "score": 0,
+   "tags": [
+    "macOS",
+    "launchd",
+    "shell",
+    "Zsh"
+   ],
+   "published_at": "2026-11-28T01:50:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/xdaily/items/d353cfdc33aaad3355aa",
+   "title": "pi が Google AI Ultra 接続 PR 提出など、11/28 の AI ニュースなど、11/28 の AI ニュース",
+   "author": "xdaily",
+   "score": 0,
+   "tags": [
+    "AI",
+    "生成AI",
+    "LLM",
+    "AIエージェント",
+    "ニュース"
+   ],
+   "published_at": "2026-11-28T01:49:24+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/rofk1zen22/items/02f4de49b2e6553b5e40",
+   "title": "AWS S3のデータを公開しないためには？アクセス制御の仕組みを整理してみた",
+   "author": "rofk1zen22",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "IAM",
+    "S3",
+    "Security"
+   ],
+   "published_at": "2026-11-28T01:47:58+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/CryptoExplorer/items/c7077d44ce6b1ce6c449",
+   "title": "Staked AAVE vs AAVE Voting Power in Governance: Who Votes?",
+   "author": "CryptoExplorer",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:47:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/siruku6/items/01c6fa4baae045ba3375",
+   "title": "[VSCode / SSH] リモートサーバに接続しようとした時に got bad result from install script と表示されてアクセスできない",
+   "author": "siruku6",
+   "score": 0,
+   "tags": [
+    "VSCode",
+    "SSH",
+    "Remote-SSH"
+   ],
+   "published_at": "2026-11-28T01:44:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kailanireyna/items/ce5a298b987ebd0c0a1d",
+   "title": "stkAAVE Cooldown vs Lido Withdrawal Queue: Exit Timing",
+   "author": "kailanireyna",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:44:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shino-note/items/59cad1782cfe102aabbf",
+   "title": "AIエージェントにデプロイさせる旅行ポータル「trip-portal-template」を公開しました",
+   "author": "shino-note",
+   "score": 0,
+   "tags": [
+    "cloudflare",
+    "Workers",
+    "個人開発",
+    "AIエージェント",
+    "旅行"
+   ],
+   "published_at": "2026-11-28T01:44:09+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jonathanac/items/8f0f907c546a9939a753",
+   "title": "How to Get ETH for Gas: Mainnet Wallet Funding",
+   "author": "jonathanac",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:43:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/PenguinCabinet/items/89627b20b6a7beee2ae2",
+   "title": "Google Cloud Computeからローカルにファイルをコピーする手順",
+   "author": "PenguinCabinet",
+   "score": 0,
+   "tags": [
+    "gcloud",
+    "GoogleCloud"
+   ],
+   "published_at": "2026-11-28T01:41:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lilly2/items/f3745c8aff2cd48386b6",
+   "title": "How to get notified when a staking cooldown ends with two alerts",
+   "author": "lilly2",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:40:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/elliottnix/items/109506ebb3d88b9281e9",
+   "title": "Stablecoin Staking vs ETH Staking When Safety Matters",
+   "author": "elliottnix",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:40:09+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/NekoByte/items/acdc3b334d44d855c3c5",
+   "title": "AIが書いたコードをレビューするときに気をつけていること",
+   "author": "NekoByte",
+   "score": 0,
+   "tags": [
+    "AI",
+    "コードレビュー",
+    "駆け出しエンジニア",
+    "学習",
+    "実践"
+   ],
+   "published_at": "2026-11-28T01:39:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/BrainCommunity/items/a0b4c148ec3f4f17db72",
+   "title": "受注で分けない1本の流れにし、古い資料の生成の道具を4段で退役させた。消さずに、前後で工程を数えた2026年10月【連載 第3部⑦】",
+   "author": "BrainCommunity",
+   "score": 0,
+   "tags": [
+    "生成AI",
+    "Claude",
+    "AI駆動開発",
+    "リファクタリング",
+    "開発プロセス"
+   ],
+   "published_at": "2026-11-28T01:35:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fukukei23/items/4e40182419fb7ed64766",
+   "title": "自律開発の3段階権限設計（AIにどこまで任せるか）",
+   "author": "fukukei23",
+   "score": 0,
+   "tags": [
+    "AI",
+    "VibeCoding",
+    "LLM"
+   ],
+   "published_at": "2026-11-28T01:34:36+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masato_y/items/e3dd815846f5522c2f05",
+   "title": "SoC(System on a Chip)とは何か",
+   "author": "masato_y",
+   "score": 0,
+   "tags": [
+    "PhysicalAI"
+   ],
+   "published_at": "2026-11-28T01:33:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sydneymich/items/d919d94c8814dfc09a98",
+   "title": "How to Stake From a Safe Multisig on Aave: Umbrella Steps",
+   "author": "sydneymich",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:33:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/winston_web3/items/cd0052395e5f672a542b",
+   "title": "How to reduce Ethereum gas fees on DeFi transactions",
+   "author": "winston_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T01:31:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kirancom1011/items/ca94ae18946a8b5dffb0",
+   "title": "Langflowとは？ AIエージェントや文書検索の仕組みを、部品をつなぐ画面でつくれるオープンソースのツールを、やさしく解説",
+   "author": "kirancom1011",
+   "score": 0,
+   "tags": [
+    "langflow",
+    "OSS",
+    "AI",
+    "エージェント"
+   ],
+   "published_at": "2026-11-28T01:30:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/NekoByte/items/173e96d65eeca4c743dc",
+   "title": "CLAUDE.mdに書いておくと開発が劇的に楽になる10の習慣",
+   "author": "NekoByte",
+   "score": 0,
+   "tags": [
+    "初心者",
+    "効率化",
+    "ツール",
+    "Claude",
+    "開発環境"
+   ],
+   "published_at": "2026-11-28T01:30:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/rino_yume/items/090d429f5e28134e0c3c",
+   "title": "Fortran 2018でFortunoを使う r004 ― Docker Composeで始める自動テストとFixture",
+   "author": "rino_yume",
+   "score": 0,
+   "tags": [
+    "Fortran",
+    "Docker",
+    "テスト自動化",
+    "数値計算",
+    "fortune"
+   ],
+   "published_at": "2026-11-28T01:30:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/rino_yume/items/3633389266fa1232e936",
+   "title": "GeoDjango徹底解説 ― Pythonで使えるGIS機能とその仕組み",
+   "author": "rino_yume",
+   "score": 0,
+   "tags": [
+    "Python",
+    "Django",
+    "GeoDjango",
+    "PostGIS",
+    "Docker"
+   ],
+   "published_at": "2026-11-28T01:28:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/boraemon2000/items/c64ecdfdafe878afca92",
+   "title": "見本の「！」を一文字変えたら、画像の検査結果が5件から4件に戻った",
+   "author": "boraemon2000",
+   "score": 0,
+   "tags": [
+    "AI",
+    "Qiita",
+    "Markdown",
+    "debug",
+    "初心者"
+   ],
+   "published_at": "2026-11-28T01:27:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Flapflops3/items/6a00f975f8c16c1c2073",
+   "title": "Coverflowで、あの頃のiPodのように。Apple Musicのアルバムをジャケットで選べるデスクトップアプリを作った",
+   "author": "Flapflops3",
+   "score": 0,
+   "tags": [
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T01:24:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/KoheiYamashita1/items/77aa878f86574d54a4c8",
+   "title": "構成図にIPを入力すると、下にコンフィグが出るHTMLを作った ― Cisco SD-WANの設計議論での活用",
+   "author": "KoheiYamashita1",
+   "score": 0,
+   "tags": [
+    "Cisco"
+   ],
+   "published_at": "2026-11-28T01:21:46+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/haoli197654/items/bc714f79ebf65f8aaa94",
+   "title": "ブラウザでMAGI-2動画を生成する流れ：テキスト・画像・音声を1本にまとめる",
+   "author": "haoli197654",
+   "score": 0,
+   "tags": [
+    "AI",
+    "動画生成",
+    "生成AI",
+    "Webサービス"
+   ],
+   "published_at": "2026-11-28T01:17:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/itaraiguma/items/b1e59609760893c2c526",
+   "title": "一度だけ実行する非同期の初期化は、失敗した結果まで保持しない ─ 保持を外す条件と、呼び直すきっかけの作り方",
+   "author": "itaraiguma",
+   "score": 0,
+   "tags": [
+    "reactnative",
+    "TypeScript",
+    "adMob",
+    "promise",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T01:15:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Julita/items/47480184713a87155a1b",
+   "title": "「最強クラス」を付ける前に、活動を書き、セルを武器ペアとして読む手順",
+   "author": "Julita",
+   "score": 0,
+   "tags": [
+    "ThroneAndLiberty",
+    "OctopathTraveler",
+    "game"
+   ],
+   "published_at": "2026-11-28T01:13:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/knn-k/items/0f415550cc63fabfd7ea",
+   "title": "Semeru Runtimeに含まれるOpenSSLのライブラリー",
+   "author": "knn-k",
+   "score": 0,
+   "tags": [
+    "Java",
+    "OpenJ9",
+    "semeru"
+   ],
+   "published_at": "2026-11-28T01:06:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nekosama_orz/items/70dc297e83145b8848d8",
+   "title": "数を入力した直後だけ、チェックが入らない ― change で表を描き直したときにクリックが消える理由と直し方",
+   "author": "nekosama_orz",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "HTML",
+    "dom",
+    "PointerEvent",
+    "個人開発"
+   ],
+   "published_at": "2026-11-28T01:04:35+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kiyotomokurodaut-source/items/9d91a36ec7ed330c720b",
+   "title": "静的サイト251ページのSEO/AIOを「ビルド時に落とす」仕組みで守る：構造化データ・llms.txt・IndexNowの実装メモ",
+   "author": "kiyotomokurodaut-source",
+   "score": 0,
+   "tags": [
+    "SEO",
+    "Python",
+    "llms.txt",
+    "IndexNow",
+    "構造化データ"
+   ],
+   "published_at": "2026-11-28T01:01:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nicheworks/items/8711907b8a4ab055a0e0",
+   "title": "人名データの旧字体・異体字をどう扱うか — Unicode正規化の限界と「原文保持＋検索キー」の設計",
+   "author": "nicheworks",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "Unicode",
+    "文字列処理",
+    "データクレンジング"
+   ],
+   "published_at": "2026-11-28T01:01:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/felixblevi/items/e59907bd1c857ddd9ce7",
+   "title": "Liquid restaking and liquid staking: how exits differ",
+   "author": "felixblevi",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:59:48+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cress_cc/items/7789c89155c3c6523e99",
+   "title": "【無料】サイバーセキュリティ専門家になる方法",
+   "author": "cress_cc",
+   "score": 0,
+   "tags": [
+    "未経験エンジニア",
+    "サイバーセキュリティ",
+    "Linux",
+    "Apache",
+    "ポエム"
+   ],
+   "published_at": "2026-11-28T00:54:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Nagi_5417/items/9257e46991aa60ad1768",
+   "title": "Azure無料アカウント経由で社内FAQボットを0円で作る方法",
+   "author": "Nagi_5417",
+   "score": 0,
+   "tags": [
+    "CopilotStudio",
+    "Azure",
+    "AI",
+    "AIエージェント",
+    "チャットボット"
+   ],
+   "published_at": "2026-11-28T00:54:47+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jingzhang_tools/items/aa01b7a5c56f0ece5df5",
+   "title": "日本の「日数・営業日・六曜」計算をブラウザ完結で実装する際の落とし穴と設計（民法140条・2026年国民の休日対応）",
+   "author": "jingzhang_tools",
+   "score": 0,
+   "tags": [
+    "個人開発",
+    "JavaScript",
+    "TypeScript",
+    "日付計算",
+    "カレンダー"
+   ],
+   "published_at": "2026-11-28T00:50:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Flapflops3/items/6c212cd3ed82c5cfe880",
+   "title": "ジャケットは合っているのに一時停止できない。自作アプリで調べた Windows のメディア操作",
+   "author": "Flapflops3",
+   "score": 0,
+   "tags": [
+    "Windows"
+   ],
+   "published_at": "2026-11-28T00:49:16+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/syantien/items/b4779d22386d477756bf",
+   "title": "【LLMのしくみ入門 第1回】大規模言語モデルとは何か ―「次の言葉を予測する」だけで、なぜここまでできるのか",
+   "author": "syantien",
+   "score": 0,
+   "tags": [
+    "LLM",
+    "生成AI",
+    "機械学習",
+    "初心者",
+    "Transformer"
+   ],
+   "published_at": "2026-11-28T00:46:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kamimura0000/items/6bad18ade1a783a08888",
+   "title": "VAP Evidence PackをPythonとNode.jsで相互検証する：固定ベクトル・scope・終了コードの設計",
+   "author": "kamimura0000",
+   "score": 0,
+   "tags": [
+    "VAP",
+    "Python",
+    "Node.js",
+    "テスト",
+    "Security"
+   ],
+   "published_at": "2026-11-28T00:34:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tommy_web3/items/e8299c617d3974897502",
+   "title": "Withdraw Max vs Typed Amount: Clear Vault Dust",
+   "author": "tommy_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:32:35+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kamimura0000/items/ed889d7342ce8d95ad2d",
+   "title": "VAP監査証跡とAIエージェントの障害復旧：RESULT_UNKNOWNを再送しない事前記録ゲート",
+   "author": "kamimura0000",
+   "score": 0,
+   "tags": [
+    "VAP",
+    "AIエージェント",
+    "分散システム",
+    "Python",
+    "監査ログ"
+   ],
+   "published_at": "2026-11-28T00:32:09+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/miltonrm/items/f20ad58f3158cb22966b",
+   "title": "How to Move Aave USDC to a Same-Chain Lending Vault",
+   "author": "miltonrm",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:31:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kamimura0000/items/34982301a4724c4538aa",
+   "title": "VAP Evidence PackのEd25519検証：small-order点・非正規符号化・外部trustの境界",
+   "author": "kamimura0000",
+   "score": 0,
+   "tags": [
+    "VAP",
+    "Security",
+    "暗号技術",
+    "Python",
+    "Node.js"
+   ],
+   "published_at": "2026-11-28T00:29:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kamimura0000/items/b279353125efe4ed7a00",
+   "title": "VAPのJCS正規化を検証する：UTF-16順序・数値文字列・重複キーと署名対象の設計",
+   "author": "kamimura0000",
+   "score": 0,
+   "tags": [
+    "VAP",
+    "Python",
+    "JSON",
+    "Security",
+    "暗号技術"
+   ],
+   "published_at": "2026-11-28T00:27:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_willson/items/f585aad09de7d12b6dd1",
+   "title": "Can Vault Shares Be Used as Collateral in DeFi? Morpho Blue",
+   "author": "robert_willson",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:26:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kamimura0000/items/a6ebb133d2e6f27ad9aa",
+   "title": "VAPのMerkle監査証跡を実装から検証する：包含証明・tree_size・欠落検出の境界",
+   "author": "kamimura0000",
+   "score": 0,
+   "tags": [
+    "VAP",
+    "Security",
+    "Python",
+    "暗号技術",
+    "監査ログ"
+   ],
+   "published_at": "2026-11-28T00:25:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/blinkgroup_jp/items/ebf863dd383e9898b922",
+   "title": "RAG構築時にLLM回答へ根拠・引用元メタデータを付与する実装パターンとLangChainでの例",
+   "author": "blinkgroup_jp",
+   "score": 0,
+   "tags": [
+    "Python",
+    "LangChain",
+    "rag",
+    "LLM",
+    "OpenAI"
+   ],
+   "published_at": "2026-11-28T00:22:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_web3/items/e5841ae2986d57395970",
+   "title": "How Timelocks Protect Lending Vault Depositors: Time to Exit",
+   "author": "robert_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:21:32+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Y_TKD/items/2e8c1782d3436c1c7b7c",
+   "title": "データパイプライン",
+   "author": "Y_TKD",
+   "score": 0,
+   "tags": [
+    "DataPipeline",
+    "dataengineering",
+    "メダリオンアーキテクチャ"
+   ],
+   "published_at": "2026-11-28T00:15:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mackw/items/9f4f612ff284d68e936d",
+   "title": "Why Are Lending Vault Yields Different on Each Chain? Costs",
+   "author": "mackw",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:14:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fabryluka142/items/ffa78a6d87e8c702d95e",
+   "title": "From Scanned Pages to Reviewable Summaries: A Preflight Checklist for OCR-to-Extract Pipelines",
+   "author": "fabryluka142",
+   "score": 0,
+   "tags": [
+    "AI",
+    "OCR",
+    "Workflow",
+    "productivity"
+   ],
+   "published_at": "2026-11-28T00:11:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/REALINE/items/4e2871e4d423ec50f05d",
+   "title": "CSVのASIN一覧からWordPressに一括投稿する：GetItemsは10件ずつ、下書きで1件ずつ送る",
+   "author": "REALINE",
+   "score": 0,
+   "tags": [
+    "Python",
+    "WordPress",
+    "CSV",
+    "Amazon",
+    "自動化"
+   ],
+   "published_at": "2026-11-28T00:10:35+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/siam__/items/b7931040bbb9818d454e",
+   "title": "英語をやれば市場価値が上がる?——給与の天井",
+   "author": "siam__",
+   "score": 0,
+   "tags": [
+    "キャリア",
+    "ITエンジニア",
+    "エンジニア",
+    "英語",
+    "ポエム"
+   ],
+   "published_at": "2026-11-28T00:08:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kvmdrai/items/0b49afe785322283f0b0",
+   "title": "Proxmox VE で LXC・Docker・Kubernetes をどう使い分けるか",
+   "author": "kvmdrai",
+   "score": 0,
+   "tags": [
+    "proxmox",
+    "Docker",
+    "lxc",
+    "kubernetes",
+    "Containers"
+   ],
+   "published_at": "2026-11-28T00:08:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/reciruhuz08/items/f5ef9c6bbc95f594aaa3",
+   "title": "Why Do DeFi Lending Yields Change So Often? A Rate Refresher",
+   "author": "reciruhuz08",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:07:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yamori813/items/a83391321995f506c1db",
+   "title": "i2cでWS2812",
+   "author": "yamori813",
+   "score": 0,
+   "tags": [
+    "I2C",
+    "LPC810",
+    "mruby",
+    "WS2812B"
+   ],
+   "published_at": "2026-11-28T00:06:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Payneteasy/items/0debb677ff3932141fc4",
+   "title": "単一PSPから決済オーケストレーションへ切り替える判断基準と移行時の設計ポイント",
+   "author": "Payneteasy",
+   "score": 0,
+   "tags": [
+    "API",
+    "fintech",
+    "決済",
+    "Webhook",
+    "アーキテクチャ"
+   ],
+   "published_at": "2026-11-28T00:04:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/masahiroteraoka/items/2ea2614cfd145724c6fc",
+   "title": "今年は何を手探りするのか",
+   "author": "masahiroteraoka",
+   "score": 0,
+   "tags": [
+    "AdventCalendar",
+    "Gb10",
+    "動画生成",
+    "LLM",
+    "PyTorch"
+   ],
+   "published_at": "2026-11-28T00:03:13+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/owofada/items/7850431d5db65732096b",
+   "title": "Smart Contract Risk vs Market Risk in DeFi Lending: Loss Size",
+   "author": "owofada",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:02:58+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mabotaki/items/1508b210d0d199999300",
+   "title": "Is DeFi Lending Yield Income or Capital Gains: Tax Rules",
+   "author": "mabotaki",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-28T00:02:34+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/takumi_engineer/items/fb13f1322adea36c84bf",
+   "title": "Javaの更新通知に慌てない：サーバー内のJavaと配布元を数分で棚卸しするPythonスクリプト",
+   "author": "takumi_engineer",
+   "score": 0,
+   "tags": [
+    "Java",
+    "Python",
+    "Security",
+    "脆弱性",
+    "Linux"
+   ],
+   "published_at": "2026-11-28T00:00:18+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/warrobotsxyz/items/1cc2084203b6d6bc44a6",
+   "title": "Python×Windows DPAPIでSQLiteバックアップや機密メモを端末ユーザー単位で暗号化保護する",
+   "author": "warrobotsxyz",
+   "score": 0,
+   "tags": [
+    "Python",
+    "Windows",
+    "Security",
+    "SQLite",
+    "Win32API"
+   ],
+   "published_at": "2026-11-28T00:00:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/qocago/items/6b8d1ab40c38cc88eba7",
+   "title": "How to Read a Vault’s Share Price With convertToAssets",
+   "author": "qocago",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:59:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/angusp/items/f6e00d736d49dc87d61c",
+   "title": "Morpho Vault V1 vs V2 Differences for Depositors",
+   "author": "angusp",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:54:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kamimura0000/items/30448bf205ab063b41ac",
+   "title": "上村十勝のVAP技術リファレンス：AI監査証跡の仕様・実装・検証",
+   "author": "kamimura0000",
+   "score": 0,
+   "tags": [
+    "AI",
+    "Security",
+    "Python",
+    "監査ログ",
+    "VAP"
+   ],
+   "published_at": "2026-11-27T23:54:09+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chris_web3/items/62cd3b9a8c573eced058",
+   "title": "What Is the Public Allocator in Morpho? How Flow Caps Work",
+   "author": "chris_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:52:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yami1103/items/a3f16be4a1b72baaac2b",
+   "title": "知識ゼロからAIと二人三脚で筋トレ記録アプリを初めて作って公開した話",
+   "author": "yami1103",
+   "score": 0,
+   "tags": [
+    "初心者"
+   ],
+   "published_at": "2026-11-27T23:48:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Sidejob/items/85d15458403632cc0f6f",
+   "title": "Ignite 2026、Power Automateを使う担当者が確認した変更3点",
+   "author": "Sidejob",
+   "score": 0,
+   "tags": [
+    "PowerAutomate",
+    "Microsoft",
+    "Ignite",
+    "PowerPlatform",
+    "企業IT"
+   ],
+   "published_at": "2026-11-27T23:45:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/infinite1oop/items/8d43365cda28d70f82d2",
+   "title": "Zephyr（その7：LinuxとMac上で使う）",
+   "author": "infinite1oop",
+   "score": 0,
+   "tags": [
+    "Zephyr",
+    "RTOS",
+    "Linux",
+    "Mac"
+   ],
+   "published_at": "2026-11-27T23:38:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ettomio0518/items/a9016d7625c6e36d8159",
+   "title": "お薬手帳に血圧記録を追加",
+   "author": "ettomio0518",
+   "score": 0,
+   "tags": [
+    "Androidアプリ",
+    "舞いカレンダー",
+    "お薬手帳",
+    "血圧記録"
+   ],
+   "published_at": "2026-11-27T23:36:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/miltonrm/items/58e112a2f89926bb51db",
+   "title": "How to choose SparkLend collateral by debt and risk",
+   "author": "miltonrm",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:35:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ennagara128/items/7975efee3c1ab5d0b165",
+   "title": "PythonのDictReaderは列数が違っても読める？ 欠けた列と空欄をCSV取り込みで区別する",
+   "author": "ennagara128",
+   "score": 0,
+   "tags": [
+    "Python",
+    "CSV",
+    "初心者"
+   ],
+   "published_at": "2026-11-27T23:29:33+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Mega1odon/items/72e200620f064d83bfd6",
+   "title": "学習ログ #47｜Laravelの週間復習・間違いメモ #8",
+   "author": "Mega1odon",
+   "score": 0,
+   "tags": [
+    "Laravel",
+    "復習",
+    "学習記録",
+    "初学者"
+   ],
+   "published_at": "2026-11-27T23:23:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/news_web3/items/00f58bd91fac53765c26",
+   "title": "How to Force Include a Transaction on Base From Ethereum",
+   "author": "news_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:23:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ksplanning/items/528a0c6cb2a2355acaa9",
+   "title": "【Laravel】Eloquent Event（booted）で全モデルの操作前後差分（Change Payload）を自動記録する監査ログ基盤",
+   "author": "ksplanning",
+   "score": 0,
+   "tags": [
+    "Laravel",
+    "PHP",
+    "Eloquent",
+    "設計",
+    "ログ"
+   ],
+   "published_at": "2026-11-27T23:22:34+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jahilhakili/items/db64d3277ef6113ce55b",
+   "title": "What a token approval lets a contract do: ERC-20 limits",
+   "author": "jahilhakili",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:22:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sharia_bnb/items/8f3392d9f244a468eb12",
+   "title": "Layer 2 vs Ethereum Mainnet: Safer Long-Term Holdings",
+   "author": "sharia_bnb",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:18:51+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/vba-design-lab/items/c1fa6bbb410eb10acc4d",
+   "title": "【Excel VBA】Public変数ではなくPropertyを使う理由",
+   "author": "vba-design-lab",
+   "score": 0,
+   "tags": [
+    "Excel",
+    "VBA",
+    "ExcelVBA",
+    "オブジェクト指向",
+    "設計"
+   ],
+   "published_at": "2026-11-27T23:17:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kk01298/items/32db0b8c2f36980f590a",
+   "title": "VScodeの拡張機能で自前 SSL 証明書を信頼する方法",
+   "author": "kk01298",
+   "score": 0,
+   "tags": [
+    "cline",
+    "SSL",
+    "LLM",
+    "VSCode"
+   ],
+   "published_at": "2026-11-27T23:13:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sajulhahul/items/0203156fe8d7d5448e24",
+   "title": "Official bridge vs third-party bridge: which is safer?",
+   "author": "sajulhahul",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:12:12+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/orca-forge/items/44de25c0303ea25f6b4a",
+   "title": "Reactの設定画面が開かない原因を調査。約1,650件のテストで見落とした範囲",
+   "author": "orca-forge",
+   "score": 0,
+   "tags": [
+    "テスト",
+    "lint",
+    "品質",
+    "フック"
+   ],
+   "published_at": "2026-11-27T23:09:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/donna_web3/items/a3b86978f396176eec32",
+   "title": "What is an output root in OP Stack? Proving Base withdrawals",
+   "author": "donna_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:07:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/homhom44/items/a4a510a21b424eab3946",
+   "title": "エディオンのECサイト不正アクセスでカード情報など漏えいの可能性。自分は対象か・何が漏れたか【2026年11月28日時点】",
+   "author": "homhom44",
+   "score": 0,
+   "tags": [
+    "Security",
+    "個人情報漏えい",
+    "不正アクセス",
+    "エディオン",
+    "クレジットカード"
+   ],
+   "published_at": "2026-11-27T23:05:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/homhom44/items/b078c9d79a6ac9dda95b",
+   "title": "CSPをすり抜けるWebRTCスキマーの実像：なぜ決済画面の監視だけでは止まらないのか",
+   "author": "homhom44",
+   "score": 0,
+   "tags": [
+    "WebRTC",
+    "CSP",
+    "Magecart",
+    "決済セキュリティ",
+    "フロントエンド"
+   ],
+   "published_at": "2026-11-27T23:03:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ethelerlo_WEB3/items/2c9b6ee601075d1877dc",
+   "title": "Cheapest Ways to Move Crypto Between Blockchains: 5 Practical Cuts",
+   "author": "ethelerlo_WEB3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T23:01:43+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/h06183113/items/90ad7fec489ecd844052",
+   "title": "How to Move Your Whole Ethereum Portfolio to Base for Less",
+   "author": "h06183113",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:56:52+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cryptotalkexpert/items/0bddeed9f2e40ae9565c",
+   "title": "Difference Between OP Stack And Arbitrum Nitro: What Users Notice",
+   "author": "cryptotalkexpert",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:52:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lemonIN/items/732ff34699ee7fbf9f8a",
+   "title": "MY BEST 言い訳シミュレーター",
+   "author": "lemonIN",
+   "score": 0,
+   "tags": [
+    "Unity",
+    "ゲーム開発",
+    "AI"
+   ],
+   "published_at": "2026-11-27T22:48:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/brugmanmandie/items/a9379132c7b0b6dffe9c",
+   "title": "Do all layer 2 networks use the same kind of bridge? No",
+   "author": "brugmanmandie",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:45:14+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/CryptoExplorer/items/9b14600d0c19c9a242dd",
+   "title": "Test Transaction or Full Amount First on a New Base Route?",
+   "author": "CryptoExplorer",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:44:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kailanireyna/items/41753c425689774c5c1a",
+   "title": "How to read a transaction page on Basescan and confirm a transfer",
+   "author": "kailanireyna",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:36:04+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jonathanac/items/300c650996183955b491",
+   "title": "How to Cut Costs Moving Funds Between Ethereum and Base",
+   "author": "jonathanac",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:30:54+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Kerdy/items/6aef8aa7a405ab325974",
+   "title": "11/28、今日のセキュリティニュース｜YCC情報システム、「AI SOC」を本格運用 - AIでログ分析、脅威検知後の対処を自動化",
+   "author": "Kerdy",
+   "score": 0,
+   "tags": [
+    "Security",
+    "サイバーセキュリティ",
+    "セキュリティニュース",
+    "YCC情報システム",
+    "soc"
+   ],
+   "published_at": "2026-11-27T22:28:28+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lilly2/items/f3abfc97aa56f7084dff",
+   "title": "How to Start a Base to Ethereum Withdrawal with the Right Checks",
+   "author": "lilly2",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:27:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/elliottnix/items/84de82d6781432eef850",
+   "title": "ETH vs WETH on Base: Which Do You Need for Gas and Swaps?",
+   "author": "elliottnix",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:27:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sydneymich/items/7e3396601643f7508b25",
+   "title": "Cheapest way to withdraw ETH from Base to Ethereum: checklist",
+   "author": "sydneymich",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:26:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/ohisama@github/items/b5e39204f2995fe88442",
+   "title": "自作MCPサーバー その33",
+   "author": "ohisama@github",
+   "score": 0,
+   "tags": [
+    "自作MCP",
+    "AI",
+    "ClaudeDesktop",
+    "C#"
+   ],
+   "published_at": "2026-11-27T22:26:36+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/takayuki_0127/items/76ad0c932558d225b742",
+   "title": "因果フォレストを EconML の CausalForestDML で動かす：正直な分割あり／なしと T-learner を、真の効果が分かるデータで比べる実装",
+   "author": "takayuki_0127",
+   "score": 0,
+   "tags": [
+    "Python",
+    "機械学習",
+    "因果推論",
+    "EconML",
+    "scikit-learn"
+   ],
+   "published_at": "2026-11-27T22:25:22+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mrplanbcde/items/c93387591309d70c8bc5",
+   "title": "第68回TOP500に見るエクサスケール時代の計算規模と大規模データの長期保管設計",
+   "author": "mrplanbcde",
+   "score": 0,
+   "tags": [
+    "HPC",
+    "ストレージ",
+    "LTO",
+    "バックアップ",
+    "インフラ"
+   ],
+   "published_at": "2026-11-27T22:20:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/winston_web3/items/93ae2db1f91e91514ada",
+   "title": "How do I use a Ledger to bridge ETH to Base safely?",
+   "author": "winston_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T22:18:34+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/maees/items/71bcdf8f8169b9f8b51c",
+   "title": "PL/Iの末尾がRならマイナス9――ゾーン10進数の符号をJavaで読む",
+   "author": "maees",
+   "score": 0,
+   "tags": [
+    "Java",
+    "初心者",
+    "pli",
+    "メインフレーム",
+    "EBCDIC"
+   ],
+   "published_at": "2026-11-27T22:15:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lhjjjk4/items/acdd6099c229d8d47bea",
+   "title": "AI Daily Digest 2026年11月28日：Claudeの透かしで解約が相次ぎ、OS-Omniがエージェントを採点する",
+   "author": "lhjjjk4",
+   "score": 0,
+   "tags": [
+    "AI",
+    "Security",
+    "エージェント",
+    "ハードウェア"
+   ],
+   "published_at": "2026-11-27T22:14:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/YushiYamamoto/items/a0e26bde754afb19a83e",
+   "title": "PHPサイトの変更が見えないとき、配信元とキャッシュの応答をどう比べるか",
+   "author": "YushiYamamoto",
+   "score": 0,
+   "tags": [
+    "PHP",
+    "HTTP",
+    "キャッシュ"
+   ],
+   "published_at": "2026-11-27T22:13:37+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/Maku-Inc/items/c55a47a73a88be271e59",
+   "title": "切れない・遅れないWebSocket！マイクロサービス時代を生き抜くリアルタイム通信の最適解",
+   "author": "Maku-Inc",
+   "score": 0,
+   "tags": [
+    "websocket",
+    "リアルタイム通信",
+    "JavaScript",
+    "Node.js",
+    "TypeScript"
+   ],
+   "published_at": "2026-11-27T22:11:59+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/alazmnaql/items/0df6f701d0eae5a358e5",
+   "title": "【Logistics Tech】Riyadhの引越しシステムにおけるルート最適化アルゴリズム",
+   "author": "alazmnaql",
+   "score": 0,
+   "tags": [
+    "logistics",
+    "algorithm",
+    "GPS",
+    "Optimization",
+    "API"
+   ],
+   "published_at": "2026-11-27T22:09:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hk816/items/7b957e239e322fc6f636",
+   "title": "【設計】バッテリー寿命を劇的に伸ばす自律省電力！「APST（Autonomous Power State Transition）」アーキテクチャ設計",
+   "author": "hk816",
+   "score": 0,
+   "tags": [
+    "#NAND",
+    "#SSD",
+    "#ESDR",
+    "#APST"
+   ],
+   "published_at": "2026-11-27T21:49:55+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mrmrmr/items/62329971c237af5f73f0",
+   "title": "ディープフェイク：技術解説",
+   "author": "mrmrmr",
+   "score": 0,
+   "tags": [
+    "GenerativeModel",
+    "videosynthesis",
+    "Faceswap",
+    "aiethics",
+    "Security"
+   ],
+   "published_at": "2026-11-27T21:30:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/SHOHS/items/61c23b32087b7279aa8e",
+   "title": "reCAPTCHA互換のボット判定サービスを個人開発で作った話",
+   "author": "SHOHS",
+   "score": 0,
+   "tags": [
+    "個人開発",
+    "Security",
+    "BOT対策",
+    "Webサービス",
+    "reCAPTCHA"
+   ],
+   "published_at": "2026-11-27T21:28:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/felixblevi/items/37ac9f1227b18e6156d7",
+   "title": "Insufficient Funds for Gas vs Execution Reverted: Next Steps",
+   "author": "felixblevi",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T21:23:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/bpnguyenvanhieu/items/14cf1fd273d19a09d194",
+   "title": "Album 2018",
+   "author": "bpnguyenvanhieu",
+   "score": 0,
+   "tags": [
+    "Vietnamese"
+   ],
+   "published_at": "2026-11-27T21:18:57+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/savor-speedup-dotage/items/e6830acb71f0f8ad0547",
+   "title": "100 TOPS級エッジAIから制御系機能安全まで：2026年11月最新のIoTハードウェア動向と設計上の重要トレードオフ",
+   "author": "savor-speedup-dotage",
+   "score": 0,
+   "tags": [
+    "IoT",
+    "エッジAI",
+    "組み込み",
+    "スマートファクトリー",
+    "マイコン"
+   ],
+   "published_at": "2026-11-27T21:12:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kvmdrai/items/581c6aef61418129751a",
+   "title": "KVM の DR ストレージはどれくらい必要か：4つの要素で見積もる",
+   "author": "kvmdrai",
+   "score": 0,
+   "tags": [
+    "proxmox",
+    "ProxmoxVE",
+    "oVirt",
+    "ストレージ"
+   ],
+   "published_at": "2026-11-27T21:12:26+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tyamada22/items/53526b77a02275dcc221",
+   "title": "【第3回】画面の編集とPDF保存をつなぐ――Android PDFユーティリティの書き出し処理",
+   "author": "tyamada22",
+   "score": 0,
+   "tags": [
+    "PDF"
+   ],
+   "published_at": "2026-11-27T21:03:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/quotidia/items/85e3417f18594775556a",
+   "title": "KDDIのクマ対策の実証、AIが見た「約1万1,600枚」は何の数か",
+   "author": "quotidia",
+   "score": 0,
+   "tags": [
+    "AI",
+    "ChatGPT",
+    "生成AI",
+    "LLM",
+    "クマ対策"
+   ],
+   "published_at": "2026-11-27T21:01:08+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_willson/items/1d07e7a7783498aee279",
+   "title": "Polygon bridge: How to complete a deposit on a phone",
+   "author": "robert_willson",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T20:38:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/robert_web3/items/0f55632bf8555bb1ad5f",
+   "title": "How to Matcha Swap: Choose Settings and Verify Your Trade",
+   "author": "robert_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T20:38:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/anguoyang/items/4a6b18436e00efc6836e",
+   "title": "公式ツールでQwen2-VLを書き出したら、ネット上に存在しないエラーで死んだ話：行き止まり4つと検索不能のエラー1つ",
+   "author": "anguoyang",
+   "score": 0,
+   "tags": [
+    "RK3588",
+    "LLM",
+    "機械学習",
+    "rockchip",
+    "RKNN"
+   ],
+   "published_at": "2026-11-27T20:37:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hirokn/items/f3b813310723d7906127",
+   "title": "マイクラの赤石ランプでBad Apple!!を動かす ― 動画→データパック変換とReplayModで連動ショートを作るまで",
+   "author": "hirokn",
+   "score": 0,
+   "tags": [
+    "minecraft",
+    "Python",
+    "データパック",
+    "ReplayMod",
+    "BadApple"
+   ],
+   "published_at": "2026-11-27T19:53:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mackw/items/6c79049e0fd46638e705",
+   "title": "SunSwap Insufficient Liquidity Error: Causes and Fixes",
+   "author": "mackw",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T19:41:10+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/XenoX/items/caff2ebd897c0d7d50c3",
+   "title": "kintoneのCSSが効かない・ある日突然戻っている。原因と、壊れない書き方",
+   "author": "XenoX",
+   "score": 0,
+   "tags": [
+    "kintone",
+    "CSS",
+    "JavaScript",
+    "kintoneカスタマイズ"
+   ],
+   "published_at": "2026-11-27T19:32:06+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/reciruhuz08/items/2c73602d1573ab8a8a06",
+   "title": "Flashbots Protect and Wallet Keys: What the RPC Can Access",
+   "author": "reciruhuz08",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T19:16:30+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/owofada/items/8bc138f0d06cf68a4e8d",
+   "title": "Eigen Layer Stakers, Operators and AVSs for Beginners: Risk",
+   "author": "owofada",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T19:16:21+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mabotaki/items/a89725e2fc1d4ab6bf25",
+   "title": "Chainlist EVM Network Directory: How It Works",
+   "author": "mabotaki",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T19:16:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/pitopito/items/c2204bd26f5d3b2e2bd1",
+   "title": "2026/11/28主にITとかセキュリティの記事",
+   "author": "pitopito",
+   "score": 0,
+   "tags": [
+    "Security",
+    "ニュース"
+   ],
+   "published_at": "2026-11-27T19:13:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mrmrmr/items/2fe7d26a8b7f7c761120",
+   "title": "【小学5年生でもわかる】ディープフェイクってなに？",
+   "author": "mrmrmr",
+   "score": 0,
+   "tags": [
+    "GenerativeModel",
+    "videosynthesis",
+    "Faceswap",
+    "aiethics",
+    "Security"
+   ],
+   "published_at": "2026-11-27T19:09:00+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/qocago/items/44c8457cf58780df19d0",
+   "title": "How to Revoke an Approval on revokecash: One Transaction",
+   "author": "qocago",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T18:50:41+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/pmc-ko/items/fec858451e93eac6f77b",
+   "title": "プリザンターのメッセージにdefaultを加えてテーマ変数で色を揃えてみる",
+   "author": "pmc-ko",
+   "score": 0,
+   "tags": [
+    "プリザンター",
+    "Pleasanter",
+    "CSS"
+   ],
+   "published_at": "2026-11-27T18:41:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/pmc-ko/items/c2888da9abafa2692bc5",
+   "title": "Qiita CLIで画像アップロードがサポートされないからGitHub併用でどうにかした話",
+   "author": "pmc-ko",
+   "score": 0,
+   "tags": [
+    "QiitaCLI",
+    "GitHub",
+    "GitHubActions",
+    "Markdown"
+   ],
+   "published_at": "2026-11-27T18:41:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/freefreefree1222/items/d9ae1414703f99e51e87",
+   "title": "Common Crawl の索引を CDX API で引けないときに HTTP Range で直接読む",
+   "author": "freefreefree1222",
+   "score": 0,
+   "tags": [
+    "Python",
+    "AI"
+   ],
+   "published_at": "2026-11-27T18:13:53+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/uta-kei02/items/ad2b3767e1fba5a8dd5d",
+   "title": "【改造Strata】AIに自分のAIエンジンを作らせてみた 〜アイデアは人間、実装はAI〜",
+   "author": "uta-kei02",
+   "score": 0,
+   "tags": [
+    "strata",
+    "codex",
+    "LocalLLM",
+    "NVLink",
+    "AI駆動開発"
+   ],
+   "published_at": "2026-11-27T18:08:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/lalatap/items/cceafab8ef2f6070dc88",
+   "title": "OneDriveの写真を古いPixelへ移すアプリを作って学んだ、MediaStoreと「検証してから消す」の実装",
+   "author": "lalatap",
+   "score": 0,
+   "tags": [
+    "Android",
+    "Kotlin",
+    "MediaStore",
+    "MicrosoftGraph",
+    "個人開発"
+   ],
+   "published_at": "2026-11-27T17:39:19+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/angusp/items/c4845fc43ed25cf345a0",
+   "title": "Gnosis Bridge vs Jumper: Which Route to Gnosis Chain?",
+   "author": "angusp",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T17:36:58+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yama3133/items/41f679b90338edcc300c",
+   "title": "AWSでOracle Databaseを使う3つの方法 RDS for Oracle、Oracle Database@AWS、ADB-Sの違いを整理してみた",
+   "author": "yama3133",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "OracleDatabase",
+    "RDS",
+    "ADB-S"
+   ],
+   "published_at": "2026-11-27T17:34:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tsukutte_mita920/items/334102ad23dbb48970b6",
+   "title": "札幌の大人向け知能検査、受け先を条件別に調べて比較した",
+   "author": "tsukutte_mita920",
+   "score": 0,
+   "tags": [
+    "IQテスト",
+    "知能検査",
+    "Python",
+    "検証",
+    "札幌"
+   ],
+   "published_at": "2026-11-27T17:18:29+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/chris_web3/items/2bcd9e5597499a18cd1e",
+   "title": "Do I Need to Approve Tokens Again? Check Bridge Allowance",
+   "author": "chris_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T17:05:14+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/fmf_tools/items/a6639b77f1a6cb8ab138",
+   "title": "APIキーなしで叩く Tempo メインネットの従量課金API 64本と、Botが対戦する Agent Arena",
+   "author": "fmf_tools",
+   "score": 0,
+   "tags": [
+    "Mac",
+    "AIAgent",
+    "Web",
+    "AgentArena"
+   ],
+   "published_at": "2026-11-27T16:59:23+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tainari/items/22f1e7d2ba3b2600d23b",
+   "title": "【Stable Diffusion】写真から顔を似せたら、決め手は「輪かく」と「見た目を読む1枚」だった（GTX 1660）",
+   "author": "tainari",
+   "score": 0,
+   "tags": [
+    "StableDiffusion",
+    "画像生成",
+    "機械学習",
+    "Python",
+    "Claude"
+   ],
+   "published_at": "2026-11-27T16:40:49+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/prismpepe/items/723c591949039d3c3912",
+   "title": "Handy Markdown Editor v1.25.0 公開のお知らせ",
+   "author": "prismpepe",
+   "score": 0,
+   "tags": [
+    "自作アプリ",
+    "Markdown",
+    "Markdownエディタ",
+    "Handy_Markdown_Editor"
+   ],
+   "published_at": "2026-11-27T16:34:15+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/iida_3/items/b52a91af3c092667b757",
+   "title": "Java初心者向け：while文で「敵のHPが0以下になるまで攻撃」を書く練習",
+   "author": "iida_3",
+   "score": 0,
+   "tags": [
+    "Java",
+    "初心者",
+    "プログラミング",
+    "学習"
+   ],
+   "published_at": "2026-11-27T16:33:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/prismpepe/items/814d35c09c3e363b7635",
+   "title": " Handy Markdown Viewer v1.17.0 簡易仕様書",
+   "author": "prismpepe",
+   "score": 0,
+   "tags": [
+    "自作アプリ",
+    "Markdown",
+    "Markdownビューア",
+    "Handy_Markdown_Viewer"
+   ],
+   "published_at": "2026-11-27T16:30:42+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/hit/items/05c9beba3cbd18deb833",
+   "title": "ほぼゼロ円で！１文書くだけで、リクエストが流れる「鼓動するアーキテクチャ図」を作るツールを作った(ARCHPULSE)",
+   "author": "hit",
+   "score": 0,
+   "tags": [
+    "設計",
+    "アーキテクチャ",
+    "CloudflareWorkers",
+    "workersai",
+    "個人開発"
+   ],
+   "published_at": "2026-11-27T16:27:27+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/tosumi-Qiita/items/02ce0f28004db8241a03",
+   "title": "個性(ペルソナ)と感情をもった対話AI「FureAI ペルソナ」を作ってみた(第4回/全6回)",
+   "author": "tosumi-Qiita",
+   "score": 0,
+   "tags": [
+    "LLM",
+    "AIセーフティ",
+    "プロンプトインジェクション",
+    "個人開発"
+   ],
+   "published_at": "2026-11-27T16:25:11+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/prismpepe/items/9c51087ad4cb45987268",
+   "title": "Handy Markdown Viewer v1.17.0 公開のお知らせ",
+   "author": "prismpepe",
+   "score": 0,
+   "tags": [
+    "自作アプリ",
+    "Markdown",
+    "Markdownビューア",
+    "Handy_Markdown_Viewer"
+   ],
+   "published_at": "2026-11-27T16:25:05+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kvmdrai/items/b12f86997891c9a55bfb",
+   "title": "Linux でブロック単位の継続的データ保護を行う device mapper ターゲット dm-cdp をオープンソースで公開しました",
+   "author": "kvmdrai",
+   "score": 0,
+   "tags": [
+    "KVM",
+    "Olvm",
+    "proxmox",
+    "oVirt",
+    "Linux"
+   ],
+   "published_at": "2026-11-27T16:17:02+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/news_web3/items/3774b82c1691f4a5b46f",
+   "title": "How Many Bitcoin Confirmations for Dapp Deposits? 1 vs 6",
+   "author": "news_web3",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T16:12:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/yama3133/items/816879e92b19b59f6a04",
+   "title": "AWS-LCの耐量子暗号を、手元とAWSのエンドポイントで測ってみた",
+   "author": "yama3133",
+   "score": 0,
+   "tags": [
+    "AWS",
+    "AWS-LC",
+    "耐量子暗号",
+    "TLSハンドシェイク"
+   ],
+   "published_at": "2026-11-27T16:10:17+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/shin270080/items/19fad61d13291faf5636",
+   "title": "GPUが20mm長い。TypeScriptで「相性NG」の理由を型にする",
+   "author": "shin270080",
+   "score": 0,
+   "tags": [
+    "TypeScript",
+    "UI",
+    "ゲーム制作",
+    "テスト"
+   ],
+   "published_at": "2026-11-27T16:01:24+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/TOAI/items/368557a869ca8b6a8fdc",
+   "title": "Pydantic v2暗黙的型変換を防ぐ静的検証ガードレールの実装",
+   "author": "TOAI",
+   "score": 0,
+   "tags": [
+    "Python",
+    "pydantic",
+    "アーキテクチャ",
+    "CI",
+    "静的解析"
+   ],
+   "published_at": "2026-11-27T16:00:25+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/siam__/items/69e4f745f28de5893cfb",
+   "title": "IT業界でPMをやるなら、IT知識がないと信頼は得られないかも",
+   "author": "siam__",
+   "score": 0,
+   "tags": [
+    "pm",
+    "プロジェクト管理",
+    "エンジニア",
+    "キャリア",
+    "ポエム"
+   ],
+   "published_at": "2026-11-27T15:52:44+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/basitmurad7/items/7e37e50c2bf7a5ba6eaa",
+   "title": "ブラウザだけでパスワード付きPDFを解除する（pdf-lib forkでAES復号）",
+   "author": "basitmurad7",
+   "score": 0,
+   "tags": [
+    "JavaScript",
+    "PDF",
+    "PDF-LIB",
+    "暗号化",
+    "フロントエンド"
+   ],
+   "published_at": "2026-11-27T15:51:39+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/proftanaka/items/5c0ede807b511cf20ad2",
+   "title": "ubuntuにおけるc言語プログラミングの初歩 --Hello World--",
+   "author": "proftanaka",
+   "score": 0,
+   "tags": [
+    "Ubuntu",
+    "C",
+    "HelloWorld",
+    "GCC",
+    "nano"
+   ],
+   "published_at": "2026-11-27T15:45:50+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/jahilhakili/items/dadf597de8a49486075f",
+   "title": "Is the Monad bridge Decentralized? Verifiers and Admin Keys",
+   "author": "jahilhakili",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T15:45:40+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/kawa-dev/items/ed2249ad377fc3f45a43",
+   "title": "~/.ssh/configを書いてSSH接続を1単語にする最小設定",
+   "author": "kawa-dev",
+   "score": 0,
+   "tags": [
+    "SSH",
+    "初心者"
+   ],
+   "published_at": "2026-11-27T15:42:32+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/koheip/items/5aea9039fb0fc3ec6e6d",
+   "title": "個人開発者向け、RevenueCatの紹介。レシート検証と課金のまとめ方",
+   "author": "koheip",
+   "score": 0,
+   "tags": [
+    "RevenueCat",
+    "iOS",
+    "reactnative",
+    "expo",
+    "Swift"
+   ],
+   "published_at": "2026-11-27T15:37:31+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/sharia_bnb/items/71352c5de56859260435",
+   "title": "How to Fix a Fraxswap Swap That Keeps Failing",
+   "author": "sharia_bnb",
+   "score": 0,
+   "tags": [
+    "tech"
+   ],
+   "published_at": "2026-11-27T15:31:01+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/cedarharbor/items/c69abedb54f844b3684a",
+   "title": "TRONのUSDTマルチシグ送金で確認する3つのコスト",
+   "author": "cedarharbor",
+   "score": 0,
+   "tags": [
+    "Tron",
+    "usdt",
+    "Blockchain"
+   ],
+   "published_at": "2026-11-27T15:13:07+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/mahaya123/items/bdaacfee44e3462ce8ef",
+   "title": "数学が苦手な人のための電験三種数学入門",
+   "author": "mahaya123",
+   "score": 0,
+   "tags": [
+    "AI",
+    "数学",
+    "電気回路"
+   ],
+   "published_at": "2026-11-27T15:03:20+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/io0323/items/ce543a3ddf5f3cd0b8ad",
+   "title": "【書評】マイクロフロントエンドの構築, 2nd Edition（Building Micro-Frontends, 2nd Edition）",
+   "author": "io0323",
+   "score": 0,
+   "tags": [
+    "マイクロフロントエンド",
+    "アーキテクチャ",
+    "フロントエンド",
+    "ドメイン駆動設計",
+    "技術書"
+   ],
+   "published_at": "2026-11-27T15:01:03+00:00"
+  },
+  {
+   "source": "qiita",
+   "url": "https://qiita.com/nico0748/items/1d5256c7acbc93d2080b",
+   "title": "RAGを簡単にまとめる",
+   "author": "nico0748",
+   "score": 0,
+   "tags": [
+    "rag",
+    "LLM",
+    "生成AI",
+    "Security"
+   ],
+   "published_at": "2026-11-27T15:00:44+00:00"
+  },
+  {
+   "source": "zenn",
+   "url": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
+   "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
+   "author": "Hikotty / Hikoto Iseda",
+   "score": null,
+   "tags": [],
+   "published_at": "2026-11-28T02:37:47+00:00"
+  },
+  {
+   "source": "zenn",
+   "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+   "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+   "author": "takesako",
+   "score": null,
+   "tags": [],
+   "published_at": "2026-11-27T23:32:57+00:00"
+  },
+  {
+   "source": "zenn",
+   "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+   "title": "パスキーは最強で美しいよ、正しく実装すればね",
+   "author": "Kanta Oikawa",
+   "score": null,
+   "tags": [],
+   "published_at": "2026-11-27T23:00:52+00:00"
+  },
+  {
+   "source": "zenn",
+   "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+   "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+   "author": "Kenichi Yoshida",
+   "score": null,
+   "tags": [],
+   "published_at": "2026-11-27T16:15:44+00:00"
+  },
+  {
+   "source": "zenn",
+   "url": "https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes",
+   "title": "Innovation Sandbox on AWS v1.4 がリリースされました！",
+   "author": "Yuki Kitagawa",
+   "score": null,
+   "tags": [],
+   "published_at": "2026-11-27T06:44:56+00:00"
+  }
+ ]
+}
